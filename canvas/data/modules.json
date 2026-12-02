@@ -4704,13 +4704,134 @@
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
     "published": true,
-    "items_count": 2,
+    "items_count": 15,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178083/items",
     "items": [
+      {
+        "id": 1082138,
+        "position": 1,
+        "title": "plan.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082138",
+        "content_id": 1738351,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738351",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "plan.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
       {
         "id": 1018782,
         "position": 2,
         "title": "Præsentationer",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178083,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082139,
+        "position": 3,
+        "title": "pres6.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082139",
+        "content_id": 1738352,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738352",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "pres6.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1018783,
+        "position": 4,
+        "title": "Opgaver",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178083,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082137,
+        "position": 5,
+        "title": "intro-to-hacking.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082137",
+        "content_id": 1738350,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738350",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "intro-to-hacking.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082147,
+        "position": 6,
+        "title": "solutions.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082147",
+        "content_id": 1738360,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738360",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "solutions.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082242,
+        "position": 7,
+        "title": "AI-evaluring",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "ExternalUrl",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/api/v1/courses/32059/module_item_redirect/1082242",
+        "external_url": "https://forms.cloud.microsoft/e/iAQZrzTi3N",
+        "new_tab": true,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082243,
+        "position": 8,
+        "title": "Teacher-only",
         "indent": 0,
         "quiz_lti": false,
         "type": "SubHeader",
@@ -4722,14 +4843,173 @@
         }
       },
       {
-        "id": 1018783,
-        "position": 3,
-        "title": "Opgaver",
+        "id": 1082140,
+        "position": 9,
+        "title": "holdark-blaa.pdf",
         "indent": 0,
         "quiz_lti": false,
-        "type": "SubHeader",
+        "type": "File",
         "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082140",
+        "content_id": 1738353,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738353",
         "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-blaa.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082141,
+        "position": 10,
+        "title": "holdark-groen.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082141",
+        "content_id": 1738354,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738354",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-groen.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082142,
+        "position": 11,
+        "title": "holdark-gul.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082142",
+        "content_id": 1738355,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738355",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-gul.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082143,
+        "position": 12,
+        "title": "holdark-lilla.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082143",
+        "content_id": 1738356,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738356",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-lilla.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082144,
+        "position": 13,
+        "title": "holdark-orange.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082144",
+        "content_id": 1738357,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738357",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-orange.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082145,
+        "position": 14,
+        "title": "holdark-rod.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082145",
+        "content_id": 1738358,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738358",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "holdark-rod.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082146,
+        "position": 15,
+        "title": "lektionsplan.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178083,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082146",
+        "content_id": 1738359,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738359",
+        "published": false,
+        "unpublishable": false,
+        "content_details": {
+          "locked": true,
+          "display_name": "lektionsplan.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      }
+    ]
+  },
+  {
+    "id": 178084,
+    "position": 60,
+    "name": "➡️ Semesterprojekt (Uge 47-51)",
+    "unlock_at": null,
+    "require_sequential_progress": false,
+    "requirement_type": "all",
+    "publish_final_grade": false,
+    "prerequisite_module_ids": [],
+    "published": true,
+    "items_count": 1,
+    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178084/items",
+    "items": [
+      {
+        "id": 1082406,
+        "position": 1,
+        "title": "Projektbeskrivelse: Semesterprojekt",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178084,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082406",
+        "page_url": "projektbeskrivelse-semesterprojekt",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/projektbeskrivelse-semesterprojekt",
+        "published": true,
         "unpublishable": true,
         "content_details": {
           "locked_for_user": false
@@ -4739,7 +5019,7 @@
   },
   {
     "id": 178086,
-    "position": 60,
+    "position": 61,
     "name": "DOB + MAGL + RACE - Projekt kickoff - 13-11-2026",
     "unlock_at": null,
     "require_sequential_progress": false,
@@ -4747,7 +5027,7 @@
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
     "published": true,
-    "items_count": 3,
+    "items_count": 5,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178086/items",
     "items": [
       {
@@ -4762,7 +5042,25 @@
         "page_url": "plan-for-dob-+-magl-+-race-projekt-kickoff",
         "publish_at": null,
         "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/plan-for-dob-+-magl-+-race-projekt-kickoff",
-        "published": false,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1082924,
+        "position": 2,
+        "title": "Projektbeskrivelse: Semesterprojekt",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178086,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082924",
+        "page_url": "projektbeskrivelse-semesterprojekt",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/projektbeskrivelse-semesterprojekt",
+        "published": true,
         "unpublishable": true,
         "content_details": {
           "locked_for_user": false
@@ -4770,21 +5068,40 @@
       },
       {
         "id": 1018785,
-        "position": 2,
+        "position": 3,
         "title": "Præsentationer",
         "indent": 0,
         "quiz_lti": false,
         "type": "SubHeader",
         "module_id": 178086,
-        "published": false,
+        "published": true,
         "unpublishable": true,
         "content_details": {
           "locked_for_user": false
         }
       },
       {
+        "id": 1082451,
+        "position": 4,
+        "title": "Semesterprojet kick-off - slides.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178086,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1082451",
+        "content_id": 1738808,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1738808",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "Semesterprojet kick-off - slides.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
         "id": 1018786,
-        "position": 3,
+        "position": 5,
         "title": "Opgaver",
         "indent": 0,
         "quiz_lti": false,
@@ -4797,20 +5114,6 @@
         }
       }
     ]
-  },
-  {
-    "id": 178084,
-    "position": 61,
-    "name": "➡️ Semesterprojekt (Uge 47-51)",
-    "unlock_at": null,
-    "require_sequential_progress": false,
-    "requirement_type": "all",
-    "publish_final_grade": false,
-    "prerequisite_module_ids": [],
-    "published": true,
-    "items_count": 0,
-    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178084/items",
-    "items": []
   },
   {
     "id": 178085,
@@ -4837,7 +5140,7 @@
         "page_url": "race-vejledning-and-projektarbejde-16-11-2026",
         "publish_at": null,
         "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/race-vejledning-and-projektarbejde-16-11-2026",
-        "published": false,
+        "published": true,
         "unpublishable": true,
         "content_details": {
           "locked_for_user": false
@@ -4848,16 +5151,99 @@
   {
     "id": 178082,
     "position": 63,
-    "name": "DOB + MAGL + RACE - Vejledning - 17-11-2026",
+    "name": "DOB + MAGL - Vejledning - 17-11-2026",
     "unlock_at": null,
     "require_sequential_progress": false,
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 5,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178082/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083231,
+        "position": 1,
+        "title": "Plan for Vejledning - 17-11-2026",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178082,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083231",
+        "page_url": "plan-for-vejledning-17-11-2026",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/plan-for-vejledning-17-11-2026",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083487,
+        "position": 2,
+        "title": "Opgaver",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178082,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083401,
+        "position": 3,
+        "title": "Link til at oprette gruppens repository",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "ExternalUrl",
+        "module_id": 178082,
+        "html_url": "https://eaaa.instructure.com/api/v1/courses/32059/module_item_redirect/1083401",
+        "external_url": "https://classroom50.org/eaaa-dob/wu-e26a/assignments/semproj/accept",
+        "new_tab": true,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083486,
+        "position": 4,
+        "title": "Præsentationer",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178082,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083612,
+        "position": 5,
+        "title": "Fra wireframes til GitHub issues - slides.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178082,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083612",
+        "content_id": 1741042,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1741042",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "Fra wireframes til GitHub issues - slides.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178087,
@@ -4868,10 +5254,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178087/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083232,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178087,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083232",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178088,
@@ -4882,24 +5287,62 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178088/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083257,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178088,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083257",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178089,
     "position": 66,
-    "name": "DOB + NYCH - Vejledning: Nedbrydning fra Figma til GitHub issues - 20-11-2026",
+    "name": "Grupper - Projektarbejde - 20-11-2026",
     "unlock_at": null,
     "require_sequential_progress": false,
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178089/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083260,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178089,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083260",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178090,
@@ -4910,10 +5353,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178090/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083262,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178090,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083262",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178091,
@@ -4924,10 +5386,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178091/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083263,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178091,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083263",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178092,
@@ -4938,10 +5419,76 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 4,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178092/items",
-    "items": []
+    "items": [
+      {
+        "id": 1087056,
+        "position": 1,
+        "title": "Præsentationer",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178092,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1087057,
+        "position": 2,
+        "title": "Routing og arkitektur - slides.pdf",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "File",
+        "module_id": 178092,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1087057",
+        "content_id": 1745271,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/files/1745271",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "display_name": "Routing og arkitektur - slides.pdf",
+          "thumbnail_url": null,
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1087058,
+        "position": 3,
+        "title": "Opgaver",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "SubHeader",
+        "module_id": 178092,
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1087059,
+        "position": 4,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178092,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1087059",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178093,
@@ -4952,10 +5499,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178093/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083264,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178093,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083264",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178094,
@@ -4966,10 +5532,48 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 2,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178094/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083266,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178094,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083266",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083267,
+        "position": 2,
+        "title": "Link til \"walking skeleton\" deployment",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Assignment",
+        "module_id": 178094,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083267",
+        "content_id": 60521,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/assignments/60521",
+        "published": true,
+        "unpublishable": false,
+        "content_details": {
+          "due_at": "2026-11-27T13:00:00Z",
+          "points_possible": 0,
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178095,
@@ -4980,10 +5584,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178095/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083276,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178095,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083276",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178096,
@@ -4994,10 +5617,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178096/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083277,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178096,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083277",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178097,
@@ -5008,10 +5650,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178097/items",
-    "items": []
+    "items": [
+      {
+        "id": 1088513,
+        "position": 1,
+        "title": "RACE + MAGL - Vejledning: Database modellering - 02-12-2026",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178097,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1088513",
+        "page_url": "race-+-magl-vejledning-database-modellering-02-12-2026",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/race-+-magl-vejledning-database-modellering-02-12-2026",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178098,
@@ -5022,10 +5683,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178098/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083278,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178098,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083278",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178099,
@@ -5036,10 +5716,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178099/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083279,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178099,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083279",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178100,
@@ -5050,38 +5749,76 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178100/items",
+    "items": [
+      {
+        "id": 1083280,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178100,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083280",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
+  },
+  {
+    "id": 178102,
+    "position": 78,
+    "name": "DOB + MAGL - Vejledning: Kvalitetssikring og merging - 08-12-2026",
+    "unlock_at": null,
+    "require_sequential_progress": false,
+    "requirement_type": "all",
+    "publish_final_grade": false,
+    "prerequisite_module_ids": [],
+    "published": true,
+    "items_count": 0,
+    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178102/items",
     "items": []
   },
   {
     "id": 178101,
-    "position": 78,
-    "name": "Grupper - Projektarbejde - 08-12-2026",
-    "unlock_at": null,
-    "require_sequential_progress": false,
-    "requirement_type": "all",
-    "publish_final_grade": false,
-    "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
-    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178101/items",
-    "items": []
-  },
-  {
-    "id": 178102,
     "position": 79,
-    "name": "DOB + MAGL - Vejledning: Kvalitetssikring - 09-12-2026",
+    "name": "Grupper - Projektarbejde - 09-12-2026",
     "unlock_at": null,
     "require_sequential_progress": false,
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
-    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178102/items",
-    "items": []
+    "published": true,
+    "items_count": 1,
+    "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178101/items",
+    "items": [
+      {
+        "id": 1083281,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178101,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083281",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178103,
@@ -5092,10 +5829,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178103/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083282,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178103,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083282",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178104,
@@ -5106,10 +5862,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178104/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083283,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178104,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083283",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178105,
@@ -5120,10 +5895,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178105/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083284,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178105,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083284",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178106,
@@ -5134,10 +5928,29 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178106/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083285,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178106,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083285",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178107,
@@ -5148,7 +5961,7 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
+    "published": true,
     "items_count": 0,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178107/items",
     "items": []
@@ -5162,10 +5975,48 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
-    "items_count": 0,
+    "published": true,
+    "items_count": 2,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178108/items",
-    "items": []
+    "items": [
+      {
+        "id": 1083286,
+        "position": 1,
+        "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Page",
+        "module_id": 178108,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083286",
+        "page_url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "publish_at": null,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "locked_for_user": false
+        }
+      },
+      {
+        "id": 1083287,
+        "position": 2,
+        "title": "Aflevering af projekt: Pitch deck + link til deployment",
+        "indent": 0,
+        "quiz_lti": false,
+        "type": "Assignment",
+        "module_id": 178108,
+        "html_url": "https://eaaa.instructure.com/courses/32059/modules/items/1083287",
+        "content_id": 60522,
+        "url": "https://eaaa.instructure.com/api/v1/courses/32059/assignments/60522",
+        "published": true,
+        "unpublishable": true,
+        "content_details": {
+          "due_at": "2026-12-17T20:00:00Z",
+          "points_possible": 0,
+          "locked_for_user": false
+        }
+      }
+    ]
   },
   {
     "id": 178109,
@@ -5176,7 +6027,7 @@
     "requirement_type": "all",
     "publish_final_grade": false,
     "prerequisite_module_ids": [],
-    "published": false,
+    "published": true,
     "items_count": 1,
     "items_url": "https://eaaa.instructure.com/api/v1/courses/32059/modules/178109/items",
     "items": [

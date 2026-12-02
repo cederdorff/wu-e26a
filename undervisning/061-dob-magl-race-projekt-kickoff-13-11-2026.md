@@ -4,7 +4,7 @@
 
 ## Dagens fokus
 
-TBA
+Vi sparker semesterprojektet igang! Alt andet afsløres på dagen ☺️
 
 ---
 
@@ -20,7 +20,11 @@ TBA
 
 ## Materialer
 
+- [Projektbeskrivelse: Semesterprojekt](./060-semesterprojekt-uge-47-51.md)
+
 ### Præsentationer
+
+- [Semesterprojet kick-off - slides.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082451)
 
 ### Opgaver
 
@@ -32,15 +36,15 @@ TBA
 ```yaml
 canvas_course_id: 32059
 canvas_module_id: 178086
-canvas_module_position: 60
+canvas_module_position: 61
 canvas_module_published: true
 canvas_module_item_id: 1018784
 canvas_module_item_position: 1
 canvas_page_id: 200741
 canvas_page_slug: "plan-for-dob-+-magl-+-race-projekt-kickoff"
 canvas_page_title: "Plan for DOB + MAGL + RACE - Projekt kickoff"
-canvas_page_published: false
-canvas_updated_at: "2026-08-10T12:34:43Z"
+canvas_page_published: true
+canvas_updated_at: "2026-11-13T06:27:47Z"
 canvas_source_url: "https://eaaa.instructure.com/courses/32059/modules/items/1018784"
 local_status: mirrored
 ```

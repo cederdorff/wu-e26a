@@ -27,7 +27,7 @@ TBA
 canvas_course_id: 32059
 canvas_module_id: 178109
 canvas_module_position: 86
-canvas_module_published: false
+canvas_module_published: true
 canvas_module_item_id: 1018787
 canvas_module_item_position: 1
 canvas_page_id: 200742

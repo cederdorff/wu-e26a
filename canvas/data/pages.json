@@ -917,15 +917,15 @@
       "html_url": "https://eaaa.instructure.com/courses/32059/users/29923",
       "pronouns": null
     },
-    "published": false,
-    "hide_from_students": true,
+    "published": true,
+    "hide_from_students": false,
     "front_page": false,
     "html_url": "https://eaaa.instructure.com/courses/32059/pages/plan-for-dob-+-magl-+-race-projekt-kickoff",
     "todo_date": null,
     "publish_at": null,
-    "updated_at": "2026-08-10T12:34:43Z",
+    "updated_at": "2026-11-13T06:27:47Z",
     "locked_for_user": false,
-    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h3>Dagens fokus</h3>\n<p>TBA</p>\n<hr>\n<h3>Agenda</h3>\n<ul>\n<li>TBA</li>\n</ul>\n<hr>\n<h3>Forberedelse</h3>\n<ul>\n<li>TBA</li>\n</ul>\n<p></p><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h3>Dagens fokus</h3>\n<p>Vi sparker semesterprojektet igang! Alt andet afsløres på dagen ☺️</p>\n<hr>\n<h3>Agenda</h3>\n<ul>\n<li>TBA</li>\n</ul>\n<hr>\n<h3>Forberedelse</h3>\n<ul>\n<li>TBA</li>\n</ul>\n<p>&nbsp;</p><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
   },
   {
     "url": "plan-for-dob-+-magl-+-race-projektpraesentationer",
@@ -1469,14 +1469,110 @@
       "html_url": "https://eaaa.instructure.com/courses/32059/users/14427",
       "pronouns": null
     },
-    "published": false,
-    "hide_from_students": true,
+    "published": true,
+    "hide_from_students": false,
     "front_page": false,
     "html_url": "https://eaaa.instructure.com/courses/32059/pages/race-vejledning-and-projektarbejde-16-11-2026",
     "todo_date": null,
     "publish_at": null,
-    "updated_at": "2026-11-11T11:33:55Z",
+    "updated_at": "2026-11-11T11:40:05Z",
     "locked_for_user": false,
-    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><p>Frivillig vejledning og projektarbejde. RACE findes i lokale 4.05 fra kl. 09.00 til 11.30. Er er velkomne til at komme forbi og sidde og arbejde.&nbsp;</p><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h2>Dagens fokus</h2>\n<p>Frivillig vejledning og projektarbejde. Brug dagen på at komme godt i gang med semesterprojektet. Kom forbi, sid og arbejd, og få hjælp, når I sidder fast.</p>\n<hr>\n<h2>Tid og sted</h2>\n<ul>\n<li><strong>Hvornår:</strong> kl. 09.00-11.30</li>\n<li><strong>Hvor:</strong> lokale 4.05</li>\n<li><strong>Hvem:</strong> RACE er i lokalet hele tiden. Der kan også sidde IxD MDU'er i lokalet.</li>\n</ul>\n<p>Det er frivilligt. I kan komme og gå, som det passer jer.</p>\n<hr>\n<h2>Hvad kan I få hjælp til?</h2>\n<p>Alt i projektet. Det kan være spørgsmål til projektbeskrivelsen og kravene, at komme i gang, en fejl I sidder fast i, eller et spørgsmål til koden.</p>\n<script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+  },
+  {
+    "url": "projektbeskrivelse-semesterprojekt",
+    "title": "Projektbeskrivelse: Semesterprojekt",
+    "created_at": "2026-11-12T20:44:53Z",
+    "editing_roles": "teachers",
+    "page_id": 210309,
+    "last_edited_by": {
+      "id": 14427,
+      "anonymous_id": "b4r",
+      "display_name": "RACE - Rasmus Vase Cederdorff",
+      "avatar_image_url": "https://data.efif.dk/Image/PersSys.ashx?cmd=EAA&key=6e3fe672-06fe-4e6b-b5ba-ececcbc54f2a&Username=race",
+      "html_url": "https://eaaa.instructure.com/courses/32059/users/14427",
+      "pronouns": null
+    },
+    "published": true,
+    "hide_from_students": false,
+    "front_page": false,
+    "html_url": "https://eaaa.instructure.com/courses/32059/pages/projektbeskrivelse-semesterprojekt",
+    "todo_date": null,
+    "publish_at": null,
+    "updated_at": "2026-11-16T09:05:09Z",
+    "locked_for_user": false,
+    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h1 id=\"semesterprojektet-byg-et-læringsspil-i-grupper\">Semesterprojektet: Byg et læringsspil i grupper</h1>\n<p>I semestrets sidste måned skal I i grupper på 3-4 bygge et <strong>læringsspil</strong>: en web app, der lærer spilleren noget, I selv har lært i løbet af semestret. Det kan fx være Git branching, SQL, HTTP-statuskoder, async JavaScript eller noget helt femte fra pensum. I vælger selv emnet, og I bestemmer selv, hvordan spillet skal fungere.</p>\n<p>I bygger altså til en målgruppe, som er jer selv, jeres medstuderende og næste årgang. (<em>Psst: Nem adgang til testbrugere!</em>)</p>\n<p>Med “spil” mener vi ikke en 60fps 3D-modelleret verden bygget i Unity, men en fullstack web app med brugere, roller, delt data og en datamodel, der er mere interessant end chatbottens. Brugerne skal kunne se og påvirke hinandens data: konkurrere på et leaderboard, spille på hold, oprette udfordringer til hinanden osv.</p>\n<p>Til pitch-dagen den 18/12 får I lov at afprøve hinandens færdige spil, foruden at give en teknisk præsentation for holdet.</p>\n<hr>\n<h2 id=\"tech-stack\">Tech stack</h2>\n<ul>\n<li>Frontend: React + React Router (framework mode med SPA output med <code>clientLoader</code> / <code>clientAction</code>)</li>\n<li>Backend: Node.js + Express (REST API)</li>\n<li>Database og auth: PostgreSQL via Supabase</li>\n<li>Styling: Vanilla CSS, Tailwind eller et UI-bibliotek, hvis I foretrækker det</li>\n<li>Tests: Manuelle tests og Playwright e2e tests</li>\n<li>Deployment: Netlify (frontend) og Render (backend) — eller noget lignende</li>\n<li>Valgfrit: Integration af et LLM API, hvis det giver mening i jeres spil, fx til hints eller forklaringer af forkerte svar</li>\n<li>Dev-værktøjer: Git + GitHub (issues, branches, PRs, projects), ESLint/Prettier, browser developer tools</li>\n</ul>\n<hr>\n<h2 id=\"emnet-frit-inden-for-semestrets-pensum\">Emnet: frit inden for semestrets pensum</h2>\n<p>I vælger selv et emne, I synes er interessant, og som I har arbejdet med i løbet af semestret. Emnet skal være noget, man kan <em>øve sig i</em> og blive bedre til, ikke bare noget, man kan læse om.</p>\n<p>Spillet skal have <strong>mindst én spilmekanik</strong>, som ikke er multiple choice: fx opgaver på tid, rækkefølge (drag-and-drop), fritekst-svar der valideres, levels der låses op, hold mod hold, daglige udfordringer eller spillerskabt indhold.</p>\n<hr>\n<h2 id=\"tekniske-krav\">Tekniske krav</h2>\n<p>Uanset emne og koncept skal jeres løsning opfylde følgende:</p>\n<ol type=\"1\">\n<li><strong>Brugere og roller</strong>: login via Supabase Auth og mindst <strong>to roller eller adgangsniveauer</strong>, fx spiller og forfatter, medlem og holdleder, eller spiller og admin. Rollerne skal håndhæves i backend (Express og/eller Row Level Security), ikke kun ved at skjule knapper i UI’et.</li>\n<li><strong>Delt data</strong>: mindst én feature, hvor brugerne ser eller påvirker hinandens data.</li>\n<li><strong>Forretningslogik i backend</strong>: point, validering af svar og andre spilleregler afgøres i backend. Hvis klienten selv kan sende sin score til serveren, kan spillerne også snyde.</li>\n<li><strong>Fejlhåndtering</strong>: inputvalidering og fejlhåndtering både i frontend og backend.</li>\n<li><strong>Tests</strong>: End-to-end tests af appens centrale flows.</li>\n<li><strong>Versionsstyring og samarbejde</strong>: user stories som GitHub issues på et kanban board, én branch pr. feature og pull requests med review fra et andet gruppemedlem, før der merges.</li>\n<li><strong>Drift</strong>: løsningen er deployet og kan tilgås af andre, med testbrugere, vi kan logge ind med.</li>\n</ol>\n<hr>\n<h2 id=\"ejerskab-af-features\">Ejerskab af features</h2>\n<p>Hvert gruppemedlem har ansvaret for mindst én feature, der går gennem <strong>alle lag</strong> af applikationen: tabel → Express route med validering → loader/action → UI → test → deployet. I hjælper selvfølgelig hinanden, og I reviewer hinandens pull requests, så alle kender hele løsningen. Men hver af jer skal kunne pege på en del af koden og sige: <em>den har jeg modelleret, bygget og sat i drift</em>.</p>\n<p>Så har I noget oplagt at tage udgangspunkt i til eksamen (se nedenfor).</p>\n<hr>\n<h2 id=\"design\">Design</h2>\n<p>Bring meget gerne jeres multimediedesigner-værktøjskasse i brug, men fald ikke for dybt i hullet. Grafisk design er ikke et læringsmål på uddannelsen, så brug ikke for meget tid på det. Lav low-fi wireframes af de vigtigste skærme og brug tid på informationsarkitekturen: hvilke sider er der, hvordan navigerer man mellem dem, og hvilke routes og dataflow resulterer det i?</p>\n<hr>\n<h2 id=\"projektkontrakt\">Projektkontrakt</h2>\n<p>Tirsdag den 17/11 afleverer hver gruppe en projektkontrakt på én side, som vi godkender ved vejledningen samme dag:</p>\n<ul>\n<li><strong>Emne og koncept</strong>: hvad lærer spilleren, og hvordan?</li>\n<li><strong>Spilmekanik</strong>: hvordan fungerer spillet?</li>\n<li><strong>Roller</strong>: hvilke roller er der, og hvad må de hver især?</li>\n<li><strong>User stories</strong>: minimum 10, MoSCoW-prioriteret som must / should / could</li>\n<li><strong>Første udkast til datamodel</strong>: en ER-skitse, og hvilke 3+ mønstre I bruger</li>\n<li><strong>Ejerskab</strong>: hvem ejer hvilken feature?</li>\n</ul>\n<hr>\n<h2 id=\"tidsplan-og-afleveringer\">Tidsplan og afleveringer</h2>\n<table style=\"border-collapse: collapse; width: 100%; height: 408px;\" border=\"1\" cellpadding=\"8\"><colgroup><col style=\"width: 4.870775%;\"><col style=\"width: 48.508946%;\"><col style=\"width: 46.520875%;\"></colgroup>\n<thead>\n<tr style=\"height: 41px;\">\n<th style=\"height: 41px;\">Dato</th>\n<th style=\"height: 41px;\">Hvad</th>\n<th style=\"height: 41px;\">Aflevering</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">13/11</td>\n<td style=\"height: 29px;\"><strong>Kickoff</strong>: emnevalg og gruppedannelse</td>\n<td style=\"height: 29px;\"></td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">16/11</td>\n<td style=\"height: 29px;\"><strong>Vejledning: </strong>projektidé og koncept skærpes. Begynd på at skitse funktionalitet, user stories, wireframes, mockups, osv.&nbsp;</td>\n<td style=\"height: 29px;\"></td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">17/11</td>\n<td style=\"height: 29px;\"><strong>Vejledning</strong>: fra wireframes til GitHub issues</td>\n<td style=\"height: 29px;\">Projektkontrakt + link til kanban board</td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">25/11</td>\n<td style=\"height: 29px;\"><strong>Vejledning</strong>: systemarkitektur og routes</td>\n<td style=\"height: 29px;\">Arkitekturdiagram + route-struktur</td>\n</tr>\n<tr style=\"height: 53px;\">\n<td style=\"height: 53px;\">27/11</td>\n<td style=\"height: 53px;\">“Walking skeleton”: login og én tabel hele vejen fra database til UI, deployet</td>\n<td style=\"height: 53px;\">Link til den deployede løsning</td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">2/12</td>\n<td style=\"height: 29px;\"><strong>Vejledning</strong>: datamodellering</td>\n<td style=\"height: 29px;\">Opdateret ER-diagram</td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">8/12</td>\n<td style=\"height: 29px;\"><strong>Vejledning</strong>: branch merging, merge-konflikter, kvalitetssikring</td>\n<td style=\"height: 29px;\">Plan for kvalitetssikring</td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">14/12</td>\n<td style=\"height: 29px;\">Feature freeze: herefter kun fejlrettelser, tests og præsentation</td>\n<td style=\"height: 29px;\"></td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">16/12</td>\n<td style=\"height: 29px;\"><strong>Vejledning</strong>: drift, environment variables og performance</td>\n<td style=\"height: 29px;\"></td>\n</tr>\n<tr style=\"height: 53px;\">\n<td style=\"height: 53px;\">17/12</td>\n<td style=\"height: 53px;\">Aflevering</td>\n<td style=\"height: 53px;\">Slides til præsentationen, URL til deployet løsning, login til testbrugere</td>\n</tr>\n<tr style=\"height: 29px;\">\n<td style=\"height: 29px;\">18/12</td>\n<td style=\"height: 29px;\"><strong>Pitch</strong>: vi spiller hinandens spil, derefter tekniske præsentationer</td>\n<td style=\"height: 29px;\"></td>\n</tr>\n</tbody>\n</table>\n<hr>\n<h2 id=\"kobling-til-eksamen\">Kobling til eksamen</h2>\n<p>Eksamen er individuel og mundtlig. I gennemgår en del af jeres kode, som I selv vælger, og viser, hvordan I er kommet <strong>fra krav til drift</strong>. Den feature, I ejer i semesterprojektet, er oplagt til det.</p>\n<p>Før derfor løbende en kort <strong>feature-log</strong> for jeres feature, fx i en Markdown-fil i repoet:</p>\n<ol type=\"1\">\n<li><strong>Krav</strong>: hvilken user story løser den? (link til issue)</li>\n<li><strong>Datamodel</strong>: hvilke tabeller og relationer, og hvorfor sådan?</li>\n<li><strong>Backend</strong>: hvilke routes, hvilken validering, hvordan er adgangen sikret?</li>\n<li><strong>Frontend</strong>: hvilke routes, loaders og actions, og hvordan håndteres fejl?</li>\n<li><strong>Kvalitetssikring</strong>: hvilke acceptkriterier, hvilke scenarier testes manuelt og hvilke med Playwright, og hvorfor? Hvilke reviews? (links til PRs)</li>\n<li><strong>Drift</strong>: hvordan kom den i produktion, og hvad lærte I af det?</li>\n</ol>\n<p>Så er meget af jeres eksamensforberedelse allerede gjort, når projektet slutter 🥳</p>\n<p>&nbsp;</p><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+  },
+  {
+    "url": "plan-for-vejledning-17-11-2026",
+    "title": "Plan for Vejledning - 17-11-2026",
+    "created_at": "2026-11-16T14:09:30Z",
+    "editing_roles": "teachers",
+    "page_id": 210511,
+    "last_edited_by": {
+      "id": 29923,
+      "anonymous_id": "n37",
+      "display_name": "Dan Okkels Brendstrup",
+      "avatar_image_url": "https://data.efif.dk/Image/PersSys.ashx?cmd=EAA&key=6e3fe672-06fe-4e6b-b5ba-ececcbc54f2a&Username=dob",
+      "html_url": "https://eaaa.instructure.com/courses/32059/users/29923",
+      "pronouns": null
+    },
+    "published": true,
+    "hide_from_students": false,
+    "front_page": false,
+    "html_url": "https://eaaa.instructure.com/courses/32059/pages/plan-for-vejledning-17-11-2026",
+    "todo_date": null,
+    "publish_at": null,
+    "updated_at": "2026-11-16T14:10:45Z",
+    "locked_for_user": false,
+    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h3 id=\"dagens-fokus\">Dagens fokus</h3>\n<p>I fik navngivet jeres game studio i fredags og arbejdet på det intielle spilkoncept, som I forhåbentlig har forfinet i løbet af mandagen, og måske skitseret nogle wireframes og en overordnet opbygning. I dag sætter vi et GitHub repo op til projektet, så I kan begynde at oprette issues, organisere dem på et project board, og tage hul på selve udviklingen.</p>\n<p>For at træne mekanikkerne arbejder vi efter <strong>GitHub Flow</strong> hele dagen: Ingen pusher direkte til <code>main</code>, men alt starter som et issue, bliver lavet i en branch og kommer ind via en pull request, som et andet gruppemedlem har reviewet. Selve projektkontrakten er også en pull request, og den er godkendt, når DOB eller MAGL har approvet den. Så har I prøvet hele flowet et par gange, før der skal skrives kode.</p>\n<hr>\n<h3 id=\"agenda\">Agenda</h3>\n<ul>\n<li>Demo: GitHub Flow fra issue til branch, pull request, review og merge</li>\n<li>Setup-sprint: Repository, kanban board, issue-skabelon og regler for <code>main</code></li>\n<li>Projektkontrakten som pull request: koncept, spilmekanik og roller</li>\n<li>Fra wireframes til user stories: skitser =&gt; MoSCoW-prioritering =&gt; issues på boardet</li>\n<li>Opsæt feature log skelettet: Alle laver deres første pull request og reviewer en andens</li>\n<li>Kontrakten til review og godkendelse (som PR)</li>\n</ul>\n<hr>\n<h3 id=\"forberedelse\">Forberedelse</h3>\n<p>Medbring jeres skitser og noter fra kick-off’en (og fra mandagens arbejde), især pitch-sætningen, plan B og samarbejdskontrakten.</p>\n<p>Øvrig uddybende læsning før eller efter lektionen (og efter behov i løbet af projektet):</p>\n<p><strong>GitHub Flow:</strong></p>\n<ul>\n<li>Læs <a href=\"https://docs.github.com/en/get-started/using-github/github-flow\">“GitHub flow”</a> i GitHub Docs. Det er et udbredt og simpelt flow for teambaseret samarbejde ift versionskontrol.</li>\n</ul>\n<p><strong>Issues og Projects:</strong></p>\n<ul>\n<li>Læs <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issues\">“About issues”</a> for at forstå, hvad et issue kan: assignees, labels, task lists og links til pull requests</li>\n<li>Læs <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects\">“About Projects”</a>, og skim <a href=\"https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/quickstart-for-projects\">“Quickstart for Projects”</a>. Det er stort set det, vi sætter op i dag</li>\n</ul>\n<p><strong>Pull requests og review:</strong></p>\n<ul>\n<li>Læs <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests\">“About pull requests”</a>, og læg mærke til, hvad en draft pull request er</li>\n<li>Læs <a href=\"https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue\">“Linking a pull request to an issue”</a> og bemærk <code>Closes #12</code> tricket</li>\n<li>Læs <a href=\"https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews\">“About pull request reviews”</a>: forskellen på <em>comment</em>, <em>approve</em> og <em>request changes</em></li>\n</ul>\n<p><strong>User stories:</strong></p>\n<ul>\n<li>Genopfrisk jeres noter fra HEOE 4 og DOB 12 om user stories og acceptkriterier. Skim evt. Atlassians <a href=\"https://www.atlassian.com/agile/project-management/user-stories\">“User stories with examples and a template”</a></li>\n</ul>\n<p>&nbsp;</p><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+  },
+  {
+    "url": "dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+    "title": "Dagligt standup + hvor er I? MELD IND SENEST KL 9:15",
+    "created_at": "2026-11-16T14:14:08Z",
+    "editing_roles": "teachers,students",
+    "page_id": 210512,
+    "last_edited_by": {
+      "id": 29923,
+      "anonymous_id": "n37",
+      "display_name": "Dan Okkels Brendstrup",
+      "avatar_image_url": "https://data.efif.dk/Image/PersSys.ashx?cmd=EAA&key=6e3fe672-06fe-4e6b-b5ba-ececcbc54f2a&Username=dob",
+      "html_url": "https://eaaa.instructure.com/courses/32059/users/29923",
+      "pronouns": null
+    },
+    "published": true,
+    "hide_from_students": false,
+    "front_page": false,
+    "html_url": "https://eaaa.instructure.com/courses/32059/pages/dagligt-standup-+-hvor-er-i-meld-ind-senest-kl-9-15",
+    "todo_date": null,
+    "publish_at": null,
+    "updated_at": "2026-12-01T21:02:51Z",
+    "locked_for_user": false,
+    "body": "<link rel=\"stylesheet\" href=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668126/Loree-2.0-canvas%20%25281%2529.css\"><h1>Standup for 2/12</h1>\n<p><em>Dagens bookede lokale: vejledning med RACE i 7G-3.01</em></p>\n<table style=\"border-collapse: collapse; width: 99.9808%; height: 559.515625px;\" border=\"1\" cellpadding=\"10\">\n<thead>\n<tr style=\"text-align: left; height: 69px;\">\n<th style=\"width: 20.004043%; height: 69px;\">Gruppe</th>\n<th style=\"width: 20.004043%; height: 69px;\">Hvad lavede vi i går?</th>\n<th style=\"width: 20.004043%; height: 69px;\">Hvad skal vi nå i dag?</th>\n<th style=\"width: 20.004043%; height: 69px;\">Hvad blokerer vores arbejde?</th>\n<th style=\"width: 20.004043%; height: 69px;\">Hvor sidder vi og arbejder i dag?</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 53px;\">\n<td style=\"width: 20.004043%; height: 53px;\"><strong>Bahnana Studios</strong><br><em>Anas, Huy, Athena, Andy</em></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n</tr>\n<tr style=\"height: 77px;\">\n<td style=\"width: 20.004043%; height: 77px;\"><strong>Barf<br></strong><em>Bertil, Andreas, Rune, Frederik N</em></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n</tr>\n<tr style=\"height: 77px;\">\n<td style=\"width: 20.004043%; height: 77px;\"><strong>Cellmates<br></strong><em>Christian, Emil, Lasse, Mohanad</em></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n</tr>\n<tr style=\"height: 77px;\">\n<td style=\"width: 20.004043%; height: 77px;\"><strong>Fat Matt<br></strong><em>Frederik LP, Trier, Martin, Tinus</em></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n</tr>\n<tr style=\"height: 76.515625px;\">\n<td style=\"width: 20.004043%; height: 76.515625px;\"><strong>Jemstone Studios<br></strong><em>Julie, Ellen, Sarah, Stine</em></td>\n<td style=\"width: 20.004043%; height: 76.515625px;\"></td>\n<td style=\"width: 20.004043%; height: 76.515625px;\"></td>\n<td style=\"width: 20.004043%; height: 76.515625px;\"></td>\n<td style=\"width: 20.004043%; height: 76.515625px;\"></td>\n</tr>\n<tr style=\"height: 53px;\">\n<td style=\"width: 20.004043%; height: 53px;\"><strong>Maage<br></strong><em>Malte, Anker, Albert</em></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n<td style=\"width: 20.004043%; height: 53px;\"></td>\n</tr>\n<tr style=\"height: 77px;\">\n<td style=\"width: 20.004043%; height: 77px;\"><strong>Scram<br></strong><em>Sanne, Candela, Annette, Mathilde</em></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n<td style=\"width: 20.004043%; height: 77px;\"></td>\n</tr>\n</tbody>\n</table><script src=\"https://instructure-uploads-eu.s3.eu-west-1.amazonaws.com/account_109130000000000001/attachments/668127/Loree-2.0.js\"></script>"
+  },
+  {
+    "url": "race-+-magl-vejledning-database-modellering-02-12-2026",
+    "title": "RACE + MAGL - Vejledning: Database modellering - 02-12-2026",
+    "created_at": "2026-12-02T07:32:03Z",
+    "editing_roles": "teachers",
+    "page_id": 212121,
+    "last_edited_by": {
+      "id": 14427,
+      "anonymous_id": "b4r",
+      "display_name": "RACE - Rasmus Vase Cederdorff",
+      "avatar_image_url": "https://data.efif.dk/Image/PersSys.ashx?cmd=EAA&key=6e3fe672-06fe-4e6b-b5ba-ececcbc54f2a&Username=race",
+      "html_url": "https://eaaa.instructure.com/courses/32059/users/14427",
+      "pronouns": null
+    },
+    "published": true,
+    "hide_from_students": false,
+    "front_page": false,
+    "html_url": "https://eaaa.instructure.com/courses/32059/pages/race-+-magl-vejledning-database-modellering-02-12-2026",
+    "todo_date": null,
+    "publish_at": null,
+    "updated_at": "2026-12-02T07:32:06Z",
+    "locked_for_user": false,
+    "body": null
   }
 ]

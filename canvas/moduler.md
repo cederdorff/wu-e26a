@@ -1,6 +1,6 @@
 # Canvas-moduler · WU-E26A
 
-Senest hentet: 2026-11-11T11:34:49.822Z
+Senest hentet: 2026-12-02T07:32:41.527Z
 
 Kursus: [WU-E26A](https://eaaa.instructure.com/courses/32059)
 
@@ -636,25 +636,46 @@ Kursus: [WU-E26A](https://eaaa.instructure.com/courses/32059)
 
 [Lokal fil](../undervisning/059-magl-6-capture-the-flag-12-11-2026.md) · publiceret
 
-### Præsentationer
-
-### Opgaver
-
-## 060 · DOB + MAGL + RACE - Projekt kickoff - 13-11-2026
-
-[Lokal fil](../undervisning/060-dob-magl-race-projekt-kickoff-13-11-2026.md) · publiceret
-
-- [Plan for DOB + MAGL + RACE - Projekt kickoff](../undervisning/060-dob-magl-race-projekt-kickoff-13-11-2026.md)
+- [plan.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082138)
 
 ### Præsentationer
 
+- [pres6.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082139)
+
 ### Opgaver
 
-## 061 · ➡️ Semesterprojekt (Uge 47-51)
+- [intro-to-hacking.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082137)
+- [solutions.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082147)
+- [AI-evaluring](https://forms.cloud.microsoft/e/iAQZrzTi3N)
 
-[Lokal fil](../undervisning/061-semesterprojekt-uge-47-51.md) · publiceret
+### Teacher-only
 
-*Ingen Canvas-elementer.*
+- [holdark-blaa.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082140)
+- [holdark-groen.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082141)
+- [holdark-gul.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082142)
+- [holdark-lilla.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082143)
+- [holdark-orange.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082144)
+- [holdark-rod.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082145)
+- [lektionsplan.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082146)
+
+## 060 · ➡️ Semesterprojekt (Uge 47-51)
+
+[Lokal fil](../undervisning/060-semesterprojekt-uge-47-51.md) · publiceret
+
+- [Projektbeskrivelse: Semesterprojekt](../undervisning/060-semesterprojekt-uge-47-51.md)
+
+## 061 · DOB + MAGL + RACE - Projekt kickoff - 13-11-2026
+
+[Lokal fil](../undervisning/061-dob-magl-race-projekt-kickoff-13-11-2026.md) · publiceret
+
+- [Plan for DOB + MAGL + RACE - Projekt kickoff](../undervisning/061-dob-magl-race-projekt-kickoff-13-11-2026.md)
+- [Projektbeskrivelse: Semesterprojekt](../undervisning/060-semesterprojekt-uge-47-51.md)
+
+### Præsentationer
+
+- [Semesterprojet kick-off - slides.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082451)
+
+### Opgaver
 
 ## 062 · RACE - Vejledning & Projektarbejde - 16-11-2026
 
@@ -662,146 +683,162 @@ Kursus: [WU-E26A](https://eaaa.instructure.com/courses/32059)
 
 - [RACE - Vejledning & Projektarbejde - 16-11-2026](../undervisning/062-race-vejledning-projektarbejde-16-11-2026.md)
 
-## 063 · DOB + MAGL + RACE - Vejledning - 17-11-2026
+## 063 · DOB + MAGL - Vejledning - 17-11-2026
 
-[Lokal fil](../undervisning/063-dob-magl-race-vejledning-17-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/063-dob-magl-vejledning-17-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Plan for Vejledning - 17-11-2026](../undervisning/063-dob-magl-vejledning-17-11-2026.md)
+
+### Opgaver
+
+- [Link til at oprette gruppens repository](https://classroom50.org/eaaa-dob/wu-e26a/assignments/semproj/accept)
+
+### Præsentationer
+
+- [Fra wireframes til GitHub issues - slides.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1083612)
 
 ## 064 · Grupper - Projektarbejde - 18-11-2026
 
-[Lokal fil](../undervisning/064-grupper-projektarbejde-18-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/064-grupper-projektarbejde-18-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 065 · Grupper - Projektarbejde - 19-11-2026
 
-[Lokal fil](../undervisning/065-grupper-projektarbejde-19-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/065-grupper-projektarbejde-19-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
-## 066 · DOB + NYCH - Vejledning: Nedbrydning fra Figma til GitHub issues - 20-11-2026
+## 066 · Grupper - Projektarbejde - 20-11-2026
 
-[Lokal fil](../undervisning/066-dob-nych-vejledning-nedbrydning-fra-figma-til-github-issues-20-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/066-grupper-projektarbejde-20-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 067 · Grupper - Projektarbejde - 23-11-2026
 
-[Lokal fil](../undervisning/067-grupper-projektarbejde-23-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/067-grupper-projektarbejde-23-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 068 · Grupper - Projektarbejde - 24-11-2026
 
-[Lokal fil](../undervisning/068-grupper-projektarbejde-24-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/068-grupper-projektarbejde-24-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 069 · DOB + RACE - Vejledning: Systemarkitektur og routes - 25-11-2026
 
-[Lokal fil](../undervisning/069-dob-race-vejledning-systemarkitektur-og-routes-25-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/069-dob-race-vejledning-systemarkitektur-og-routes-25-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+### Præsentationer
+
+- [Routing og arkitektur - slides.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1087057)
+
+### Opgaver
+
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 070 · Grupper - Projektarbejde - 26-11-2026
 
-[Lokal fil](../undervisning/070-grupper-projektarbejde-26-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/070-grupper-projektarbejde-26-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 071 · Grupper - Projektarbejde - 27-11-2026
 
-[Lokal fil](../undervisning/071-grupper-projektarbejde-27-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/071-grupper-projektarbejde-27-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
+- Link til "walking skeleton" deployment — Assignment
 
 ## 072 · Grupper - Projektarbejde - 30-11-2026
 
-[Lokal fil](../undervisning/072-grupper-projektarbejde-30-11-2026.md) · upubliceret
+[Lokal fil](../undervisning/072-grupper-projektarbejde-30-11-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 073 · Grupper - Projektarbejde - 01-12-2026
 
-[Lokal fil](../undervisning/073-grupper-projektarbejde-01-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/073-grupper-projektarbejde-01-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 074 · RACE + MAGL - Vejledning: Database modellering - 02-12-2026
 
-[Lokal fil](../undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [RACE + MAGL - Vejledning: Database modellering - 02-12-2026](../undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md)
 
 ## 075 · Grupper - Projektarbejde - 03-12-2026
 
-[Lokal fil](../undervisning/075-grupper-projektarbejde-03-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/075-grupper-projektarbejde-03-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 076 · Grupper - Projektarbejde - 04-12-2026
 
-[Lokal fil](../undervisning/076-grupper-projektarbejde-04-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/076-grupper-projektarbejde-04-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 077 · Grupper - Projektarbejde - 07-12-2026
 
-[Lokal fil](../undervisning/077-grupper-projektarbejde-07-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/077-grupper-projektarbejde-07-12-2026.md) · publiceret
+
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
+
+## 078 · DOB + MAGL - Vejledning: Kvalitetssikring og merging - 08-12-2026
+
+[Lokal fil](../undervisning/078-dob-magl-vejledning-kvalitetssikring-og-merging-08-12-2026.md) · publiceret
 
 *Ingen Canvas-elementer.*
 
-## 078 · Grupper - Projektarbejde - 08-12-2026
+## 079 · Grupper - Projektarbejde - 09-12-2026
 
-[Lokal fil](../undervisning/078-grupper-projektarbejde-08-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/079-grupper-projektarbejde-09-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
-
-## 079 · DOB + MAGL - Vejledning: Kvalitetssikring - 09-12-2026
-
-[Lokal fil](../undervisning/079-dob-magl-vejledning-kvalitetssikring-09-12-2026.md) · upubliceret
-
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 080 · Grupper - Projektarbejde - 10-12-2026
 
-[Lokal fil](../undervisning/080-grupper-projektarbejde-10-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/080-grupper-projektarbejde-10-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 081 · Grupper - Projektarbejde - 11-12-2026
 
-[Lokal fil](../undervisning/081-grupper-projektarbejde-11-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/081-grupper-projektarbejde-11-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 082 · Grupper - Projektarbejde - 14-12-2026
 
-[Lokal fil](../undervisning/082-grupper-projektarbejde-14-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/082-grupper-projektarbejde-14-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 083 · Grupper - Projektarbejde - 15-12-2026
 
-[Lokal fil](../undervisning/083-grupper-projektarbejde-15-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/083-grupper-projektarbejde-15-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
 
 ## 084 · RACE + DOB - Vejledning: Deployment og perf - 16-12-2026
 
-[Lokal fil](../undervisning/084-race-dob-vejledning-deployment-og-perf-16-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/084-race-dob-vejledning-deployment-og-perf-16-12-2026.md) · publiceret
 
 *Ingen Canvas-elementer.*
 
 ## 085 · Grupper - Aflevering af projekt - 17-12-2026
 
-[Lokal fil](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md) · publiceret
 
-*Ingen Canvas-elementer.*
+- [Dagligt standup + hvor er I? MELD IND SENEST KL 9:15](../undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
+- Aflevering af projekt: Pitch deck + link til deployment — Assignment
 
 ## 086 · DOB + MAGL + RACE - Projektpræsentationer - 18-12-2026
 
-[Lokal fil](../undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md) · upubliceret
+[Lokal fil](../undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md) · publiceret
 
 - [Plan for DOB + MAGL + RACE - Projektpræsentationer](../undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md)

@@ -2,9 +2,27 @@
 
 ## Materialer
 
+- [plan.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082138)
+
 ### Præsentationer
 
+- [pres6.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082139)
+
 ### Opgaver
+
+- [intro-to-hacking.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082137)
+- [solutions.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082147)
+- [AI-evaluring](https://forms.cloud.microsoft/e/iAQZrzTi3N)
+
+### Teacher-only
+
+- [holdark-blaa.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082140)
+- [holdark-groen.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082141)
+- [holdark-gul.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082142)
+- [holdark-lilla.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082143)
+- [holdark-orange.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082144)
+- [holdark-rod.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082145)
+- [lektionsplan.pdf](https://eaaa.instructure.com/courses/32059/modules/items/1082146)
 
 ---
 

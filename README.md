@@ -111,36 +111,36 @@ Moduler markeret med *kladde i Canvas* er endnu ikke publiceret til de studerend
 - [057 · MAGL 5 - Backend auth enforcement - 10-11-2026](./undervisning/057-magl-5-backend-auth-enforcement-10-11-2026.md)
 - [058 · RACE 11 - Authorization og session expiration - 11-11-2026](./undervisning/058-race-11-authorization-og-session-expiration-11-11-2026.md)
 - [059 · MAGL 6 - CAPTURE THE FLAG - 12-11-2026](./undervisning/059-magl-6-capture-the-flag-12-11-2026.md)
-- [060 · DOB + MAGL + RACE - Projekt kickoff - 13-11-2026](./undervisning/060-dob-magl-race-projekt-kickoff-13-11-2026.md)
 
 ### Semesterprojekt (Uge 47-51)
 
-- [061 · Forløbsoversigt og fælles materialer](./undervisning/061-semesterprojekt-uge-47-51.md)
+- [060 · Forløbsoversigt og fælles materialer](./undervisning/060-semesterprojekt-uge-47-51.md)
+- [061 · DOB + MAGL + RACE - Projekt kickoff - 13-11-2026](./undervisning/061-dob-magl-race-projekt-kickoff-13-11-2026.md)
 - [062 · RACE - Vejledning & Projektarbejde - 16-11-2026](./undervisning/062-race-vejledning-projektarbejde-16-11-2026.md)
-- [063 · DOB + MAGL + RACE - Vejledning - 17-11-2026](./undervisning/063-dob-magl-race-vejledning-17-11-2026.md) — *kladde i Canvas*
-- [064 · Grupper - Projektarbejde - 18-11-2026](./undervisning/064-grupper-projektarbejde-18-11-2026.md) — *kladde i Canvas*
-- [065 · Grupper - Projektarbejde - 19-11-2026](./undervisning/065-grupper-projektarbejde-19-11-2026.md) — *kladde i Canvas*
-- [066 · DOB + NYCH - Vejledning: Nedbrydning fra Figma til GitHub issues - 20-11-2026](./undervisning/066-dob-nych-vejledning-nedbrydning-fra-figma-til-github-issues-20-11-2026.md) — *kladde i Canvas*
-- [067 · Grupper - Projektarbejde - 23-11-2026](./undervisning/067-grupper-projektarbejde-23-11-2026.md) — *kladde i Canvas*
-- [068 · Grupper - Projektarbejde - 24-11-2026](./undervisning/068-grupper-projektarbejde-24-11-2026.md) — *kladde i Canvas*
-- [069 · DOB + RACE - Vejledning: Systemarkitektur og routes - 25-11-2026](./undervisning/069-dob-race-vejledning-systemarkitektur-og-routes-25-11-2026.md) — *kladde i Canvas*
-- [070 · Grupper - Projektarbejde - 26-11-2026](./undervisning/070-grupper-projektarbejde-26-11-2026.md) — *kladde i Canvas*
-- [071 · Grupper - Projektarbejde - 27-11-2026](./undervisning/071-grupper-projektarbejde-27-11-2026.md) — *kladde i Canvas*
-- [072 · Grupper - Projektarbejde - 30-11-2026](./undervisning/072-grupper-projektarbejde-30-11-2026.md) — *kladde i Canvas*
-- [073 · Grupper - Projektarbejde - 01-12-2026](./undervisning/073-grupper-projektarbejde-01-12-2026.md) — *kladde i Canvas*
-- [074 · RACE + MAGL - Vejledning: Database modellering - 02-12-2026](./undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md) — *kladde i Canvas*
-- [075 · Grupper - Projektarbejde - 03-12-2026](./undervisning/075-grupper-projektarbejde-03-12-2026.md) — *kladde i Canvas*
-- [076 · Grupper - Projektarbejde - 04-12-2026](./undervisning/076-grupper-projektarbejde-04-12-2026.md) — *kladde i Canvas*
-- [077 · Grupper - Projektarbejde - 07-12-2026](./undervisning/077-grupper-projektarbejde-07-12-2026.md) — *kladde i Canvas*
-- [078 · Grupper - Projektarbejde - 08-12-2026](./undervisning/078-grupper-projektarbejde-08-12-2026.md) — *kladde i Canvas*
-- [079 · DOB + MAGL - Vejledning: Kvalitetssikring - 09-12-2026](./undervisning/079-dob-magl-vejledning-kvalitetssikring-09-12-2026.md) — *kladde i Canvas*
-- [080 · Grupper - Projektarbejde - 10-12-2026](./undervisning/080-grupper-projektarbejde-10-12-2026.md) — *kladde i Canvas*
-- [081 · Grupper - Projektarbejde - 11-12-2026](./undervisning/081-grupper-projektarbejde-11-12-2026.md) — *kladde i Canvas*
-- [082 · Grupper - Projektarbejde - 14-12-2026](./undervisning/082-grupper-projektarbejde-14-12-2026.md) — *kladde i Canvas*
-- [083 · Grupper - Projektarbejde - 15-12-2026](./undervisning/083-grupper-projektarbejde-15-12-2026.md) — *kladde i Canvas*
-- [084 · RACE + DOB - Vejledning: Deployment og perf - 16-12-2026](./undervisning/084-race-dob-vejledning-deployment-og-perf-16-12-2026.md) — *kladde i Canvas*
-- [085 · Grupper - Aflevering af projekt - 17-12-2026](./undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md) — *kladde i Canvas*
-- [086 · DOB + MAGL + RACE - Projektpræsentationer - 18-12-2026](./undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md) — *kladde i Canvas*
+- [063 · DOB + MAGL - Vejledning - 17-11-2026](./undervisning/063-dob-magl-vejledning-17-11-2026.md)
+- [064 · Grupper - Projektarbejde - 18-11-2026](./undervisning/064-grupper-projektarbejde-18-11-2026.md)
+- [065 · Grupper - Projektarbejde - 19-11-2026](./undervisning/065-grupper-projektarbejde-19-11-2026.md)
+- [066 · Grupper - Projektarbejde - 20-11-2026](./undervisning/066-grupper-projektarbejde-20-11-2026.md)
+- [067 · Grupper - Projektarbejde - 23-11-2026](./undervisning/067-grupper-projektarbejde-23-11-2026.md)
+- [068 · Grupper - Projektarbejde - 24-11-2026](./undervisning/068-grupper-projektarbejde-24-11-2026.md)
+- [069 · DOB + RACE - Vejledning: Systemarkitektur og routes - 25-11-2026](./undervisning/069-dob-race-vejledning-systemarkitektur-og-routes-25-11-2026.md)
+- [070 · Grupper - Projektarbejde - 26-11-2026](./undervisning/070-grupper-projektarbejde-26-11-2026.md)
+- [071 · Grupper - Projektarbejde - 27-11-2026](./undervisning/071-grupper-projektarbejde-27-11-2026.md)
+- [072 · Grupper - Projektarbejde - 30-11-2026](./undervisning/072-grupper-projektarbejde-30-11-2026.md)
+- [073 · Grupper - Projektarbejde - 01-12-2026](./undervisning/073-grupper-projektarbejde-01-12-2026.md)
+- [074 · RACE + MAGL - Vejledning: Database modellering - 02-12-2026](./undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md)
+- [075 · Grupper - Projektarbejde - 03-12-2026](./undervisning/075-grupper-projektarbejde-03-12-2026.md)
+- [076 · Grupper - Projektarbejde - 04-12-2026](./undervisning/076-grupper-projektarbejde-04-12-2026.md)
+- [077 · Grupper - Projektarbejde - 07-12-2026](./undervisning/077-grupper-projektarbejde-07-12-2026.md)
+- [078 · DOB + MAGL - Vejledning: Kvalitetssikring og merging - 08-12-2026](./undervisning/078-dob-magl-vejledning-kvalitetssikring-og-merging-08-12-2026.md)
+- [079 · Grupper - Projektarbejde - 09-12-2026](./undervisning/079-grupper-projektarbejde-09-12-2026.md)
+- [080 · Grupper - Projektarbejde - 10-12-2026](./undervisning/080-grupper-projektarbejde-10-12-2026.md)
+- [081 · Grupper - Projektarbejde - 11-12-2026](./undervisning/081-grupper-projektarbejde-11-12-2026.md)
+- [082 · Grupper - Projektarbejde - 14-12-2026](./undervisning/082-grupper-projektarbejde-14-12-2026.md)
+- [083 · Grupper - Projektarbejde - 15-12-2026](./undervisning/083-grupper-projektarbejde-15-12-2026.md)
+- [084 · RACE + DOB - Vejledning: Deployment og perf - 16-12-2026](./undervisning/084-race-dob-vejledning-deployment-og-perf-16-12-2026.md)
+- [085 · Grupper - Aflevering af projekt - 17-12-2026](./undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md)
+- [086 · DOB + MAGL + RACE - Projektpræsentationer - 18-12-2026](./undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md)
 
 ### Øvrige Canvas-sider
 

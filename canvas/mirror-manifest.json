@@ -1,6 +1,6 @@
 {
   "course_id": 32059,
-  "pulled_at": "2026-11-11T11:34:49.822Z",
+  "pulled_at": "2026-12-02T07:32:41.527Z",
   "files": {
     "undervisning/001-1-semester-webudvikling.md": {
       "local_hash": "d4757cfbbf057b4e4dac48920ce816076b8df196b2f4a461dd540a532ffb9270",
@@ -235,116 +235,116 @@
       "canvas_hash": "02faa70b5a9aaf9977525021b9607893615e4d37054090a601308fe910ded4bb"
     },
     "undervisning/059-magl-6-capture-the-flag-12-11-2026.md": {
-      "local_hash": "7b850d4cd5548db134451fade71f670924e313179824949ae3621fb4ec568ea4",
-      "canvas_hash": "7b850d4cd5548db134451fade71f670924e313179824949ae3621fb4ec568ea4"
+      "local_hash": "4ed4fc54719504c9ed4eb851a970f4ed09ed99766f86949cc0baad53824c49c7",
+      "canvas_hash": "4ed4fc54719504c9ed4eb851a970f4ed09ed99766f86949cc0baad53824c49c7"
     },
-    "undervisning/060-dob-magl-race-projekt-kickoff-13-11-2026.md": {
-      "local_hash": "4f2b87c84a90ae72f419cf47d591a4b3980b0f2549019e674e64586ec74c8ea2",
-      "canvas_hash": "4f2b87c84a90ae72f419cf47d591a4b3980b0f2549019e674e64586ec74c8ea2"
+    "undervisning/060-semesterprojekt-uge-47-51.md": {
+      "local_hash": "3dba25d99fe3140d6a5113bc5c8437c8916da5fcf7674ae02e1e0eaa02f26b2c",
+      "canvas_hash": "3dba25d99fe3140d6a5113bc5c8437c8916da5fcf7674ae02e1e0eaa02f26b2c"
     },
-    "undervisning/061-semesterprojekt-uge-47-51.md": {
-      "local_hash": "1130fb32ed251d394cda43c041040e47ae060981c0e80ef4089f50dd94c7abeb",
-      "canvas_hash": "1130fb32ed251d394cda43c041040e47ae060981c0e80ef4089f50dd94c7abeb"
+    "undervisning/061-dob-magl-race-projekt-kickoff-13-11-2026.md": {
+      "local_hash": "ec3c44f6f696a0bede8986f6b1cea95f052558b9d44364a8b33136070efc58bb",
+      "canvas_hash": "ec3c44f6f696a0bede8986f6b1cea95f052558b9d44364a8b33136070efc58bb"
     },
     "undervisning/062-race-vejledning-projektarbejde-16-11-2026.md": {
       "local_hash": "48fcbe6a5f3eb3de7c4aec618c420729f068086627a37b04d89501307de67c89",
       "canvas_hash": "48fcbe6a5f3eb3de7c4aec618c420729f068086627a37b04d89501307de67c89"
     },
-    "undervisning/063-dob-magl-race-vejledning-17-11-2026.md": {
-      "local_hash": "51a78c5ba237a2b750cb06e554f8c8d10ad0462d63761ffa4493118624d7e829",
-      "canvas_hash": "51a78c5ba237a2b750cb06e554f8c8d10ad0462d63761ffa4493118624d7e829"
+    "undervisning/063-dob-magl-vejledning-17-11-2026.md": {
+      "local_hash": "ca7d5d47cebbe1f664b1a4087e40f73ac74cd5c61c08a7cafac915a71e7c13c8",
+      "canvas_hash": "ca7d5d47cebbe1f664b1a4087e40f73ac74cd5c61c08a7cafac915a71e7c13c8"
     },
     "undervisning/064-grupper-projektarbejde-18-11-2026.md": {
-      "local_hash": "3aa1d8acaff8b46764cdfce2601c446ed94252c84a00b6c312dfa3446d6b81e0",
-      "canvas_hash": "3aa1d8acaff8b46764cdfce2601c446ed94252c84a00b6c312dfa3446d6b81e0"
+      "local_hash": "dbd164934f1d3dec199ee59b46e082eaccc67568832f28c4ed84d64eeeb9e63f",
+      "canvas_hash": "dbd164934f1d3dec199ee59b46e082eaccc67568832f28c4ed84d64eeeb9e63f"
     },
     "undervisning/065-grupper-projektarbejde-19-11-2026.md": {
-      "local_hash": "dd325070fbe605014750aa051e6fe0caa3f67565838b2f1aefb57b33ebf3e8cc",
-      "canvas_hash": "dd325070fbe605014750aa051e6fe0caa3f67565838b2f1aefb57b33ebf3e8cc"
+      "local_hash": "dbc5c6baf12dc3ce485d45c20cc78bf07a22ceb4bc771cd5f9c64b53e2464d5b",
+      "canvas_hash": "dbc5c6baf12dc3ce485d45c20cc78bf07a22ceb4bc771cd5f9c64b53e2464d5b"
     },
-    "undervisning/066-dob-nych-vejledning-nedbrydning-fra-figma-til-github-issues-20-11-2026.md": {
-      "local_hash": "694ccc90399d4d9c5354b88d4be5649396622f21317588e264556771f818e89e",
-      "canvas_hash": "694ccc90399d4d9c5354b88d4be5649396622f21317588e264556771f818e89e"
+    "undervisning/066-grupper-projektarbejde-20-11-2026.md": {
+      "local_hash": "cbf41a35a38cbbcaa084f93211ea6494b009828632a91b09a4e74cd677728a00",
+      "canvas_hash": "cbf41a35a38cbbcaa084f93211ea6494b009828632a91b09a4e74cd677728a00"
     },
     "undervisning/067-grupper-projektarbejde-23-11-2026.md": {
-      "local_hash": "dbf6e81b0f063f18c9f04c475eb79631cfa80ef8ae4f2434ee28f0fc29a00b1d",
-      "canvas_hash": "dbf6e81b0f063f18c9f04c475eb79631cfa80ef8ae4f2434ee28f0fc29a00b1d"
+      "local_hash": "c5daadbfcd2ec0c029b92d17270f22bedbbed06135993550517fdad5d5ca4a22",
+      "canvas_hash": "c5daadbfcd2ec0c029b92d17270f22bedbbed06135993550517fdad5d5ca4a22"
     },
     "undervisning/068-grupper-projektarbejde-24-11-2026.md": {
-      "local_hash": "a944547747c8dcecb389d98720f7adbc983d95bd2990cee3b936be67a0558f76",
-      "canvas_hash": "a944547747c8dcecb389d98720f7adbc983d95bd2990cee3b936be67a0558f76"
+      "local_hash": "1be69c706507d8ebb7b7e8514ac9218599d12d450f61a042b451c9a7518a62da",
+      "canvas_hash": "1be69c706507d8ebb7b7e8514ac9218599d12d450f61a042b451c9a7518a62da"
     },
     "undervisning/069-dob-race-vejledning-systemarkitektur-og-routes-25-11-2026.md": {
-      "local_hash": "f98297e4419b096ca84c2d62be02d9aed8d80b91c508fd62e6465f5a18865f19",
-      "canvas_hash": "f98297e4419b096ca84c2d62be02d9aed8d80b91c508fd62e6465f5a18865f19"
+      "local_hash": "8b63c746b907d77bb8cb7f53a5adf314aa1f82d83de85e727ca51885d7b75d8d",
+      "canvas_hash": "8b63c746b907d77bb8cb7f53a5adf314aa1f82d83de85e727ca51885d7b75d8d"
     },
     "undervisning/070-grupper-projektarbejde-26-11-2026.md": {
-      "local_hash": "a52202f9a740e1b5f2778d3c23c752702ce08a31ae0b0d349796291ddbe67961",
-      "canvas_hash": "a52202f9a740e1b5f2778d3c23c752702ce08a31ae0b0d349796291ddbe67961"
+      "local_hash": "3edcb7bab31bc27a6d389a72e31c1eef3b22da4c610f8c6f4e8027592d8d77c5",
+      "canvas_hash": "3edcb7bab31bc27a6d389a72e31c1eef3b22da4c610f8c6f4e8027592d8d77c5"
     },
     "undervisning/071-grupper-projektarbejde-27-11-2026.md": {
-      "local_hash": "f1efc5abd6694a83b5fdcb4266f154bd9e51fc14f503768e2a9bafb5b205488f",
-      "canvas_hash": "f1efc5abd6694a83b5fdcb4266f154bd9e51fc14f503768e2a9bafb5b205488f"
+      "local_hash": "90a1212c854db31d37fecc1e0710448fc61534a30b8fbdfb88c73bbe1c09b898",
+      "canvas_hash": "90a1212c854db31d37fecc1e0710448fc61534a30b8fbdfb88c73bbe1c09b898"
     },
     "undervisning/072-grupper-projektarbejde-30-11-2026.md": {
-      "local_hash": "f5de4ab4d7e39a12a297182ff274476cbe058f06181126c91322d0ca9bf08641",
-      "canvas_hash": "f5de4ab4d7e39a12a297182ff274476cbe058f06181126c91322d0ca9bf08641"
+      "local_hash": "28dc34fe6faf3345f50b8ec443ae061ea2a2088428813ac9b0fb87617a89d759",
+      "canvas_hash": "28dc34fe6faf3345f50b8ec443ae061ea2a2088428813ac9b0fb87617a89d759"
     },
     "undervisning/073-grupper-projektarbejde-01-12-2026.md": {
-      "local_hash": "2317de1f23eede5a092a67a7b40b2ec5951a4fc1eed0a8238a0eff1437c851f7",
-      "canvas_hash": "2317de1f23eede5a092a67a7b40b2ec5951a4fc1eed0a8238a0eff1437c851f7"
+      "local_hash": "90c20ecf1d267a1f1e7129ceacf932bc0d344354cbf3aa79d1fcd4d89115116c",
+      "canvas_hash": "90c20ecf1d267a1f1e7129ceacf932bc0d344354cbf3aa79d1fcd4d89115116c"
     },
     "undervisning/074-race-magl-vejledning-database-modellering-02-12-2026.md": {
       "local_hash": "f3fade7286b270a1e46bf1e3edefe2971ecc0d3759679d41d4e285507375723e",
       "canvas_hash": "f3fade7286b270a1e46bf1e3edefe2971ecc0d3759679d41d4e285507375723e"
     },
     "undervisning/075-grupper-projektarbejde-03-12-2026.md": {
-      "local_hash": "8d2196af9d213eff345c676e7db2f345f424d8e98aebb29bec5e9c2a607427c9",
-      "canvas_hash": "8d2196af9d213eff345c676e7db2f345f424d8e98aebb29bec5e9c2a607427c9"
+      "local_hash": "b7c37d6fadc90576b863a0922c976dc9bf625f975171b339983854ab12d4e39e",
+      "canvas_hash": "b7c37d6fadc90576b863a0922c976dc9bf625f975171b339983854ab12d4e39e"
     },
     "undervisning/076-grupper-projektarbejde-04-12-2026.md": {
-      "local_hash": "b3db78b18935ae0aea994c84c818cedcb8e114befbe6d7a6d4493be34b9c6165",
-      "canvas_hash": "b3db78b18935ae0aea994c84c818cedcb8e114befbe6d7a6d4493be34b9c6165"
+      "local_hash": "b485f6ff9fdd5fa39e85507075eb594dbb3199bd47d032d5d38098aa2dfbb8ce",
+      "canvas_hash": "b485f6ff9fdd5fa39e85507075eb594dbb3199bd47d032d5d38098aa2dfbb8ce"
     },
     "undervisning/077-grupper-projektarbejde-07-12-2026.md": {
-      "local_hash": "5ebffbb991ee663a50bf5612a30073249613a2f865356707b09046b0a418b2c9",
-      "canvas_hash": "5ebffbb991ee663a50bf5612a30073249613a2f865356707b09046b0a418b2c9"
+      "local_hash": "d8c7b6a58f3ae09e5270ac7a96cf3659b28e1dd2a9d87ddaaf1731359114ba0a",
+      "canvas_hash": "d8c7b6a58f3ae09e5270ac7a96cf3659b28e1dd2a9d87ddaaf1731359114ba0a"
     },
-    "undervisning/078-grupper-projektarbejde-08-12-2026.md": {
-      "local_hash": "d343b974404a203dcf7300fe354715e791c944cf2422a32172b9eec0ad304e6a",
-      "canvas_hash": "d343b974404a203dcf7300fe354715e791c944cf2422a32172b9eec0ad304e6a"
+    "undervisning/078-dob-magl-vejledning-kvalitetssikring-og-merging-08-12-2026.md": {
+      "local_hash": "578ea382118ef8f01d8a2360703367cab4ebb740ec04f5644141d8fc8366c392",
+      "canvas_hash": "578ea382118ef8f01d8a2360703367cab4ebb740ec04f5644141d8fc8366c392"
     },
-    "undervisning/079-dob-magl-vejledning-kvalitetssikring-09-12-2026.md": {
-      "local_hash": "65164c5b5e38d3f676391d2926d6aebeebce761d4808af883c9b291ac8bfdde7",
-      "canvas_hash": "65164c5b5e38d3f676391d2926d6aebeebce761d4808af883c9b291ac8bfdde7"
+    "undervisning/079-grupper-projektarbejde-09-12-2026.md": {
+      "local_hash": "c5b663936a61e2e23b321672e286301d6ba36b78f83133a65b4deccb07adf552",
+      "canvas_hash": "c5b663936a61e2e23b321672e286301d6ba36b78f83133a65b4deccb07adf552"
     },
     "undervisning/080-grupper-projektarbejde-10-12-2026.md": {
-      "local_hash": "cb4ae717af294b057156715c9203eb6ab7024a590081c3b1b44bd6cbb48e9e7e",
-      "canvas_hash": "cb4ae717af294b057156715c9203eb6ab7024a590081c3b1b44bd6cbb48e9e7e"
+      "local_hash": "4b10d9b651a0931fb6c07daa98c29dfdafc6163eee6917a7e5e7aaf1dd48ce2f",
+      "canvas_hash": "4b10d9b651a0931fb6c07daa98c29dfdafc6163eee6917a7e5e7aaf1dd48ce2f"
     },
     "undervisning/081-grupper-projektarbejde-11-12-2026.md": {
-      "local_hash": "0e908cd996afef4f803553d52144d68b7011bb2b4da0216a9c7c3fa459c95dce",
-      "canvas_hash": "0e908cd996afef4f803553d52144d68b7011bb2b4da0216a9c7c3fa459c95dce"
+      "local_hash": "d25ef8af5c6862956a9b7025a6a96d037c5c832e047215be337e7da89d4264c8",
+      "canvas_hash": "d25ef8af5c6862956a9b7025a6a96d037c5c832e047215be337e7da89d4264c8"
     },
     "undervisning/082-grupper-projektarbejde-14-12-2026.md": {
-      "local_hash": "5c4cd9ff680d3bd2f12dc18a34d1de08eef5382a389db935e50638d168fdf496",
-      "canvas_hash": "5c4cd9ff680d3bd2f12dc18a34d1de08eef5382a389db935e50638d168fdf496"
+      "local_hash": "7b306508e4beb4b716e15339d758c8b2e5bd182231616e5c3a55de899a404d46",
+      "canvas_hash": "7b306508e4beb4b716e15339d758c8b2e5bd182231616e5c3a55de899a404d46"
     },
     "undervisning/083-grupper-projektarbejde-15-12-2026.md": {
-      "local_hash": "fe2d8a7212412ce8a1f30d443891558e93a36a60ebeb043ae8b9cbbe7a177425",
-      "canvas_hash": "fe2d8a7212412ce8a1f30d443891558e93a36a60ebeb043ae8b9cbbe7a177425"
+      "local_hash": "190ae50b024ee6f84d804ddf40e06ba7c933e82edde3d6f59508112d42a271d8",
+      "canvas_hash": "190ae50b024ee6f84d804ddf40e06ba7c933e82edde3d6f59508112d42a271d8"
     },
     "undervisning/084-race-dob-vejledning-deployment-og-perf-16-12-2026.md": {
-      "local_hash": "dfed1e07df160b5eab97698973ee60d30d0d85a83691c1c02dbbd449d8f59272",
-      "canvas_hash": "dfed1e07df160b5eab97698973ee60d30d0d85a83691c1c02dbbd449d8f59272"
+      "local_hash": "3c93998a7125662823ae3d51f8bc7aae5c9f46bdac15ab65a1320d527d5dd355",
+      "canvas_hash": "3c93998a7125662823ae3d51f8bc7aae5c9f46bdac15ab65a1320d527d5dd355"
     },
     "undervisning/085-grupper-aflevering-af-projekt-17-12-2026.md": {
-      "local_hash": "78e04c6efff7c42a09367c0f6c77aceca9e56588bb0cbdd504276de38a6a64c7",
-      "canvas_hash": "78e04c6efff7c42a09367c0f6c77aceca9e56588bb0cbdd504276de38a6a64c7"
+      "local_hash": "098442c4580999ef208e2f9d0b466c68f4345965175821f9334abdf1b80877b1",
+      "canvas_hash": "098442c4580999ef208e2f9d0b466c68f4345965175821f9334abdf1b80877b1"
     },
     "undervisning/086-dob-magl-race-projektpraesentationer-18-12-2026.md": {
-      "local_hash": "5de694f3977b0f15dcb365629f4cf0aded93a10f828e302cf06525b3811a8f70",
-      "canvas_hash": "5de694f3977b0f15dcb365629f4cf0aded93a10f828e302cf06525b3811a8f70"
+      "local_hash": "7627f7c0159348eafe801afbb0368ec1bdd51d942ab496cdf9d3e7afbc0eb879",
+      "canvas_hash": "7627f7c0159348eafe801afbb0368ec1bdd51d942ab496cdf9d3e7afbc0eb879"
     },
     "undervisning/087-arbejdsark-create-table-joins-og-normalisering.md": {
       "local_hash": "4ca5f19f7a5332618fdb1a06b04b1e63f1fadcf693d73a399941228523b664f9",
