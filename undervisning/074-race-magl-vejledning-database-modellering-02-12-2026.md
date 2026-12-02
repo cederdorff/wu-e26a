@@ -16,13 +16,15 @@ Dagens tema er database modellering, og I afleverer jeres **opdaterede ER-diagra
 
 Det sidste punkt er også punkt 2 i jeres feature-log til eksamen. Det, vi finder, laver I til issues.
 
+Til sidst kort om **Row Level Security (RLS)**, med udgangspunkt i chatbotten fra step 17. Er RLS slået fra, kan alle med jeres anon key læse og ændre jeres tabeller uden om jeres backend. Slå RLS til på alle tabeller i `public`. Jeres data går gennem Express, så I behøver ingen policies. Login med `supabase.auth` fra frontenden virker som før. Læs mere i Supabases guide til [Row Level Security](https://supabase.com/docs/guides/database/postgres/row-level-security).
+
 ---
 
 ## Materialer
 
 ### Præsentationer
 
-- [Vejledning · Datamodel og fem nedslag i jeres repositories](https://cederdorff.com/wu-e26a/vejledning-projekt/)
+- [Vejledning · Datamodel, RLS og fem nedslag i jeres repositories](https://cederdorff.com/wu-e26a/vejledning-projekt/)
 
 ---
 

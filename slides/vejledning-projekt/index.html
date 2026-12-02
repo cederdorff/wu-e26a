@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Vejledning · Semesterprojekt · WU-E26A · 2. december 2026" />
-    <title>Vejledning · datamodel og nedslag · WU-E26A</title>
+    <title>Vejledning · datamodel, RLS og nedslag · WU-E26A</title>
     <link rel="stylesheet" href="./theme.css" />
   </head>
   <body>
@@ -84,6 +84,143 @@
             </div>
           </div>
           <p class="bottom-line">Det sidste punkt er også punkt 2 i jeres <b>feature-log</b> til eksamen. Og det er billigere at rette modellen <b>nu</b>.</p>
+        </section>
+
+        <section id="er" class="fill" data-accent="cyan">
+          <span class="eyebrow">Dagens tema · database modellering · eksempel</span>
+          <h2>Sådan ser det ud i chatbotten</h2>
+          <div class="stage">
+            <svg class="er" viewBox="0 0 1400 560" role="img" aria-label="ER-diagram: auth.users, threads, messages og thread_members med primary keys, foreign keys og relationer">
+              <!-- relations -->
+              <path class="rel" d="M360 132 H455 V176 H550" />
+              <path class="rel" d="M850 132 H945 V176 H1040" />
+              <path class="rel" d="M700 252 V330" />
+              <path class="rel" d="M210 208 V446 H550" />
+              <rect class="pill" x="420" y="98" width="70" height="30" rx="15" /><text class="lbl" x="455" y="119">1 : N</text>
+              <rect class="pill" x="910" y="98" width="70" height="30" rx="15" /><text class="lbl" x="945" y="119">1 : N</text>
+              <text class="note" x="716" y="296">ON DELETE CASCADE</text>
+              <rect class="pill nm" x="315" y="380" width="200" height="30" rx="15" /><text class="lbl" x="415" y="401">N : M via join-tabel</text>
+
+              <!-- auth.users -->
+              <rect class="tbl" x="60" y="60" width="300" height="148" rx="12" />
+              <text class="hd" x="80" y="94">auth.users</text>
+              <line class="sep" x1="60" y1="110" x2="360" y2="110" />
+              <text class="col" x="80" y="140">id</text><text class="pk" x="340" y="140">PK</text>
+              <text class="col" x="80" y="184">email</text>
+
+              <!-- threads -->
+              <rect class="tbl" x="550" y="60" width="300" height="192" rx="12" />
+              <text class="hd" x="570" y="94">threads</text>
+              <line class="sep" x1="550" y1="110" x2="850" y2="110" />
+              <text class="col" x="570" y="140">id</text><text class="pk" x="830" y="140">PK</text>
+              <text class="col" x="570" y="184">user_id</text><text class="fk" x="830" y="184">FK</text>
+              <text class="col" x="570" y="228">title</text>
+
+              <!-- messages -->
+              <rect class="tbl" x="1040" y="60" width="300" height="192" rx="12" />
+              <text class="hd" x="1060" y="94">messages</text>
+              <line class="sep" x1="1040" y1="110" x2="1340" y2="110" />
+              <text class="col" x="1060" y="140">id</text><text class="pk" x="1320" y="140">PK</text>
+              <text class="col" x="1060" y="184">thread_id</text><text class="fk" x="1320" y="184">FK</text>
+              <text class="col" x="1060" y="228">content</text>
+
+              <!-- thread_members -->
+              <rect class="tbl" x="550" y="330" width="300" height="192" rx="12" />
+              <text class="hd" x="570" y="364">thread_members</text>
+              <line class="sep" x1="550" y1="380" x2="850" y2="380" />
+              <text class="col" x="570" y="410">thread_id</text><text class="pk" x="784" y="410">PK</text><text class="fk" x="830" y="410">FK</text>
+              <text class="col" x="570" y="454">user_id</text><text class="pk" x="784" y="454">PK</text><text class="fk" x="830" y="454">FK</text>
+              <rect class="hl" x="556" y="472" width="288" height="40" rx="8" />
+              <text class="col" x="570" y="498">role</text><text class="rolelbl" x="830" y="498">admin / member</text>
+
+              <!-- legend -->
+              <text class="legend" x="1040" y="350"><tspan class="pk">PK</tspan> primary key</text>
+              <text class="legend" x="1040" y="390"><tspan class="fk">FK</tspan> foreign key</text>
+              <text class="legend" x="1040" y="430"><tspan class="rolelbl">role</tspan> hvem må hvad</text>
+            </svg>
+          </div>
+          <p class="bottom-line">Fra MAGL's arbejdsark. Vis jeres model på samme måde: tabeller, nøgler, relationer og roller.</p>
+        </section>
+
+        <section id="rls" class="fill" data-accent="orange">
+          <span class="eyebrow">Row Level Security · tilbage til chatbotten</span>
+          <h2>To veje ind til de samme tråde</h2>
+          <div class="stage">
+            <div class="pipe2 pipe-rls">
+              <div class="row good">
+                <div class="tag" style="--c: var(--green)">Gennem Express<small>det byggede du i step 17</small></div>
+                <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /api/threads</pre><div class="n">med Bobs token</div></div>
+                <div class="ar">→</div>
+                <div class="st win"><span>Express</span><pre class="viz-code">WHERE user_id = ${req.userId}</pre><div class="n good">tjekker ejeren</div></div>
+                <div class="ar">→</div>
+                <div class="st"><span>Postgres</span><div class="n good">Bobs tråde</div></div>
+              </div>
+              <div class="row bad">
+                <div class="tag" style="--c: var(--red)">Uden om Express<small>URL og anon key ligger i browseren</small></div>
+                <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /rest/v1/threads</pre><div class="n">med anon key</div></div>
+                <div class="ar">→</div>
+                <div class="st leak"><span>Supabase</span><pre class="viz-code">SELECT * FROM threads</pre><div class="n bad">ingen tjek</div></div>
+                <div class="ar">→</div>
+                <div class="st leak"><span>Postgres</span><div class="n bad">alle tråde</div><small class="c-muted">RLS er slået fra</small></div>
+              </div>
+            </div>
+            <pre class="viz-code rls-curl">curl <span class="s">"$VITE_SUPABASE_URL/rest/v1/threads?select=*"</span> -H <span class="s">"apikey: $VITE_SUPABASE_ANON_KEY"</span></pre>
+          </div>
+          <p class="bottom-line">Step 17 lukker den øverste vej. Den nederste går helt uden om Express.</p>
+        </section>
+
+        <section id="rls-til" class="fill" data-accent="green">
+          <span class="eyebrow">Row Level Security · slået til</span>
+          <h2>Samme to veje. Nu med RLS</h2>
+          <div class="stage">
+            <div class="pipe2 pipe-rls">
+              <div class="row good">
+                <div class="tag" style="--c: var(--green)">Gennem Express<small>virker som før</small></div>
+                <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /api/threads</pre><div class="n">med Bobs token</div></div>
+                <div class="ar">→</div>
+                <div class="st win"><span>Express</span><pre class="viz-code">WHERE user_id = ${req.userId}</pre><div class="n good">tjekker ejeren</div></div>
+                <div class="ar">→</div>
+                <div class="st"><span>Postgres</span><div class="n good">Bobs tråde</div><small class="c-muted">backenden ejer tabellen, så RLS rammer den ikke</small></div>
+              </div>
+              <div class="row good">
+                <div class="tag" style="--c: var(--green)">Uden om Express<small>samme curl som før</small></div>
+                <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /rest/v1/threads</pre><div class="n">med anon key</div></div>
+                <div class="ar">→</div>
+                <div class="st"><span>Supabase</span><pre class="viz-code">SELECT * FROM threads</pre></div>
+                <div class="ar">→</div>
+                <div class="st win"><span>Postgres</span><pre class="viz-code">RLS: ingen policy</pre><div class="n good">[ ]</div></div>
+              </div>
+            </div>
+          </div>
+          <p class="bottom-line">Nu står reglen to steder: i Express og i databasen.</p>
+        </section>
+
+        <section id="rls-veje" class="fill" data-accent="green">
+          <span class="eyebrow">Row Level Security · i jeres projekt</span>
+          <h2>Slå RLS til. I behøver ingen policies</h2>
+          <div class="stage">
+            <div class="col3 c2 rls2">
+              <article style="--c: var(--green)">
+                <span>Data · gennem Express</span>
+                <strong>RLS til på alle tabeller</strong>
+                <p>Så afviser Supabase anon key. Jeres backend forbinder direkte til Postgres og mærker ingen forskel.</p>
+                <pre class="viz-code"><span class="k">alter table</span> threads
+  <span class="k">enable row level security</span>;</pre>
+                <div class="foot">Express tjekker stadig <code>req.userId</code> og rollen.</div>
+              </article>
+              <article style="--c: var(--cyan)">
+                <span>Login · direkte fra frontenden</span>
+                <strong>supabase.auth virker som før</strong>
+                <p>Login og tokens ligger i Supabase Auth, ikke i jeres tabeller. RLS ændrer ikke ved det.</p>
+                <pre class="viz-code"><span class="k">await</span> supabase.auth.signInWithPassword({
+  email,
+  password,
+});</pre>
+                <div class="foot">Ingen <code>supabase.from()</code> i frontenden. Data går gennem Express.</div>
+              </article>
+            </div>
+          </div>
+          <p class="bottom-line"><b>Advisors → Security Advisor</b> i Supabase viser, hvilke tabeller der mangler RLS.</p>
         </section>
       </div>
     </div>

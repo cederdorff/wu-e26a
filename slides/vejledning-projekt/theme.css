@@ -132,3 +132,65 @@
 .dm-check code {
   white-space: nowrap;
 }
+
+/* RLS slides: two cards with code */
+.rls2 article {
+  grid-template-rows: auto auto auto 1fr auto;
+  gap: 14px;
+  padding: 26px 30px;
+}
+.rls2 article > p {
+  font-size: 21px !important;
+}
+.rls2 .viz-code {
+  align-self: center;
+  font-size: 17px;
+  white-space: pre;
+  overflow-x: auto;
+}
+.rls2 .dm-steps li code {
+  white-space: nowrap;
+}
+
+/* ER diagram of the chatbot (inline SVG, theme tokens) */
+.er {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+.er .tbl { fill: var(--soft); stroke: var(--line); stroke-width: 2; }
+.er .sep { stroke: var(--line); stroke-width: 2; }
+.er .hd { fill: var(--accent); font: 800 24px "SFMono-Regular", Consolas, monospace; }
+.er .col { fill: var(--ink); font: 600 21px "SFMono-Regular", Consolas, monospace; }
+.er .pk { fill: var(--yellow); font: 800 17px Inter, system-ui, sans-serif; text-anchor: end; }
+.er .fk { fill: var(--cyan); font: 800 17px Inter, system-ui, sans-serif; text-anchor: end; }
+.er .rel { fill: none; stroke: var(--muted); stroke-width: 2.5; }
+.er .pill { fill: #090d0d; stroke: var(--green); stroke-width: 2; }
+.er .pill.nm { stroke: var(--purple); }
+.er .lbl { fill: var(--ink); font: 800 16px Inter, system-ui, sans-serif; text-anchor: middle; }
+.er .note { fill: var(--orange); font: 700 16px "SFMono-Regular", Consolas, monospace; }
+.er .hl { fill: color-mix(in srgb, var(--orange) 14%, transparent); }
+.er .rolelbl { fill: var(--orange); font: 700 16px Inter, system-ui, sans-serif; text-anchor: end; }
+.er .legend { fill: var(--muted); font: 600 19px Inter, system-ui, sans-serif; }
+.er .legend tspan { text-anchor: start; }
+
+/* RLS pipelines: browser -> middle -> Postgres */
+.pipe-rls .row {
+  grid-template-columns: 190px minmax(0, 1fr) 40px minmax(0, 1.15fr) 40px minmax(0, 1fr);
+}
+.pipe-rls .st small {
+  font-size: 16px;
+  line-height: 1.3;
+}
+.pipe-rls .row.good .st.win {
+  border-color: color-mix(in srgb, var(--green) 55%, transparent);
+  background: color-mix(in srgb, var(--green) 9%, transparent);
+}
+.rls-curl {
+  margin-top: 24px !important;
+  font-size: 16px;
+  overflow-x: auto;
+}
+.reveal pre.viz-code.rls-curl {
+  font-size: 17px;
+}
