@@ -133,13 +133,21 @@
               <rect class="hl" x="556" y="472" width="288" height="40" rx="8" />
               <text class="col" x="570" y="498">role</text><text class="rolelbl" x="830" y="498">admin / member</text>
 
+              <!-- badges matching the checklist -->
+              <g class="bd"><circle cx="402" cy="113" r="17" /><text x="402" y="119">1</text></g>
+              <g class="bd"><circle cx="1340" cy="62" r="17" /><text x="1340" y="68">2</text></g>
+              <g class="bd"><circle cx="868" cy="492" r="17" /><text x="868" y="498">3</text></g>
+              <g class="bd"><circle cx="868" cy="350" r="17" /><text x="868" y="356">4</text></g>
+
               <!-- legend -->
-              <text class="legend" x="1040" y="350"><tspan class="pk">PK</tspan> primary key</text>
-              <text class="legend" x="1040" y="390"><tspan class="fk">FK</tspan> foreign key</text>
-              <text class="legend" x="1040" y="430"><tspan class="rolelbl">role</tspan> hvem må hvad</text>
+              <g class="lg"><circle cx="1058" cy="339" r="14" /><text class="n" x="1058" y="344">1</text><text class="t" x="1084" y="345">Nøgler og relationer</text></g>
+              <g class="lg"><circle cx="1058" cy="381" r="14" /><text class="n" x="1058" y="386">2</text><text class="t" x="1084" y="387">Titlen står kun i threads (3NF)</text></g>
+              <g class="lg"><circle cx="1058" cy="423" r="14" /><text class="n" x="1058" y="428">3</text><text class="t" x="1084" y="429">Rolle og ON DELETE</text></g>
+              <g class="lg"><circle cx="1058" cy="465" r="14" /><text class="n" x="1058" y="470">4</text><text class="t" x="1084" y="471">Delt: flere brugere i én tråd</text></g>
+              <text class="legend" x="1044" y="520"><tspan class="pk">PK</tspan> primary key   <tspan class="fk">FK</tspan> foreign key</text>
             </svg>
           </div>
-          <p class="bottom-line">Fra MAGL's arbejdsark. Vis jeres model på samme måde: tabeller, nøgler, relationer og roller.</p>
+          <p class="bottom-line">Fra MAGL's arbejdsark. Tallene er punkterne fra tjeklisten. Vis jeres model på samme måde.</p>
         </section>
 
         <section id="rls-hvad" class="fill" data-accent="orange">
@@ -151,8 +159,8 @@
                 <span>To spørgsmål</span>
                 <strong>Hvem er du? Hvad må du?</strong>
                 <div class="aa">
-                  <div><b>Authentication</b><small>Hvem er du?</small><p>Login og token. RACE 9 og 10.</p></div>
-                  <div><b>Authorization</b><small>Hvad må du?</small><p>Bob får 404 på alices tråd. Step 17.</p></div>
+                  <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="10" width="40" height="28" rx="5"/><circle cx="17" cy="23" r="5"/><path d="M9 33c1.5-4 4.5-5 8-5s6.5 1 8 5"/><path d="M29 20h10M29 26h8"/></svg><b>Authentication</b><small>Hvem er du?</small><p>Login og token. RACE 9 og 10.</p></div>
+                  <div><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="21" width="30" height="21" rx="4"/><path d="M15 21v-6a9 9 0 0 1 18 0v6"/><circle cx="24" cy="31" r="3"/></svg><b>Authorization</b><small>Hvad må du?</small><p>Bob får 404 på alices tråd. Step 17.</p></div>
                 </div>
               </article>
               <article style="--c: var(--orange)">
@@ -230,20 +238,23 @@
               <article style="--c: var(--green)">
                 <span>Slå til · alle tabeller i public</span>
                 <strong>RLS til, ingen policies</strong>
-                <p>Så lukker REST-API'et for anon key. Jeres backend forbinder direkte til Postgres og mærker ingen forskel.</p>
-                <pre class="viz-code"><span class="k">alter table</span> threads
-  <span class="k">enable row level security</span>;</pre>
-                <div class="foot">Express tjekker stadig <code>req.userId</code> og rollen.</div>
+                <div class="tlist">
+                  <div><code>threads</code><em class="on">RLS ✓</em><small>0 policies</small></div>
+                  <div><code>messages</code><em class="on">RLS ✓</em><small>0 policies</small></div>
+                  <div><code>thread_members</code><em class="on">RLS ✓</em><small>0 policies</small></div>
+                </div>
+                <pre class="viz-code"><span class="k">alter table</span> threads <span class="k">enable row level security</span>;</pre>
+                <div class="foot">Backenden mærker ingen forskel. Express tjekker stadig <code>req.userId</code> og rollen.</div>
               </article>
               <article style="--c: var(--cyan)">
-                <span>Uændret · login direkte fra frontenden</span>
-                <strong>supabase.auth virker som før</strong>
-                <p>Login og tokens ligger i Supabase Auth, ikke i jeres tabeller. RLS ændrer ikke ved det.</p>
-                <pre class="viz-code"><span class="k">await</span> supabase.auth.signInWithPassword({
-  email,
-  password,
-});</pre>
-                <div class="foot">Ingen <code>supabase.from()</code> i frontenden. Data går gennem Express.</div>
+                <span>Sådan går trafikken</span>
+                <strong>Login direkte. Data gennem Express</strong>
+                <div class="flows">
+                  <div class="ok"><b>Frontend</b><i>→</i><b>Supabase Auth</b><small>✓ login og token</small></div>
+                  <div class="ok"><b>Frontend</b><i>→</i><b>Express</b><i>→</i><b>Postgres</b><small>✓ data</small></div>
+                  <div class="no"><b>Frontend</b><i>→</i><b><code>supabase.from()</code></b><small>✗ lukket af RLS</small></div>
+                </div>
+                <div class="foot"><code>supabase.auth</code> virker som før. RLS rører ikke login.</div>
               </article>
             </div>
           </div>
@@ -277,7 +288,12 @@
 <span class="k">on</span> threads <span class="k">for select</span>
 <span class="k">to</span> authenticated
 <span class="k">using</span> ((<span class="k">select</span> auth.uid()) = user_id);</pre>
-                <div class="foot">Bob får kun sine egne. Alices rækker er der bare ikke.</div>
+                <div class="rows">
+                  <div class="hd"><span>title</span><span>user_id</span><span>Bob ser</span></div>
+                  <div class="ok"><span>"Pizza?"</span><span>bob</span><span>✓</span></div>
+                  <div class="ok"><span>"Eksamen"</span><span>bob</span><span>✓</span></div>
+                  <div class="gone"><span>"Hemmelig"</span><span>alice</span><span>skjult</span></div>
+                </div>
               </article>
               <article style="--c: var(--green)">
                 <span>insert · with check</span>
@@ -286,7 +302,11 @@
 <span class="k">on</span> threads <span class="k">for insert</span>
 <span class="k">to</span> authenticated
 <span class="k">with check</span> ((<span class="k">select</span> auth.uid()) = user_id);</pre>
-                <div class="foot">Bob kan ikke oprette en tråd med alices <code>user_id</code>.</div>
+                <div class="rows">
+                  <div class="hd"><span>Bob indsætter</span><span>user_id</span><span>Svar</span></div>
+                  <div class="ok"><span>"Ny tråd"</span><span>bob</span><span>✓ oprettet</span></div>
+                  <div class="no"><span>"Snyd"</span><span>alice</span><span>✗ afvist</span></div>
+                </div>
               </article>
             </div>
           </div>
@@ -309,7 +329,7 @@
   <span class="k">where</span> threads.id = messages.thread_id
     <span class="k">and</span> threads.user_id = (<span class="k">select</span> auth.uid())
 ));</pre>
-                <div class="foot"><code>messages</code> har ingen <code>user_id</code>. Så spørger du tråden.</div>
+                <div class="chain"><b>messages</b><i>→</i><b>threads</b><i>→</i><b>user_id = dig?</b></div>
               </article>
               <article style="--c: var(--purple)">
                 <span>delete · roller i thread_members</span>
@@ -323,11 +343,11 @@
     <span class="k">and</span> m.user_id = (<span class="k">select</span> auth.uid())
     <span class="k">and</span> m.role = <span class="s">'admin'</span>
 ));</pre>
-                <div class="foot">Brugeren skal også have lov at se sine egne rækker i <code>thread_members</code>.</div>
+                <div class="chain"><b>threads</b><i>→</i><b>thread_members</b><i>→</i><b>role = 'admin'?</b></div>
               </article>
             </div>
           </div>
-          <p class="bottom-line">Samme tabeller som i ER-diagrammet. Roller i en tabel kan håndhæves af databasen.</p>
+          <p class="bottom-line">En policy kan slå op i andre tabeller. Men brugeren skal også kunne se sine egne rækker i <code>thread_members</code>.</p>
         </section>
       </div>
     </div>
