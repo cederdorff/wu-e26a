@@ -161,7 +161,7 @@
                 <div class="lvl">
                   <div class="bad"><b>UI</b><code>{isOwner &amp;&amp; &lt;Delete /&gt;}</code><small>✗ Skjuler kun knappen</small></div>
                   <div class="ok"><b>Express</b><code>WHERE user_id = ${req.userId}</code><small>✓ Step 17</small></div>
-                  <div class="ok"><b>Postgres</b><code>RLS + policy</code><small>✓ Hver række, hver gang</small></div>
+                  <div class="ok"><b>Postgres</b><code>RLS + policy</code><small>✓ Hver række, via Supabase</small></div>
                 </div>
               </article>
             </div>
@@ -175,7 +175,7 @@
           <div class="stage">
             <div class="pipe2 pipe-rls">
               <div class="row good">
-                <div class="tag" style="--c: var(--green)">Gennem Express<small>det byggede du i step 17</small></div>
+                <div class="tag" style="--c: var(--green)">Gennem Express<small>direkte forbindelse til Postgres, step 17</small></div>
                 <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /api/threads</pre><div class="n">med Bobs token</div></div>
                 <div class="ar">→</div>
                 <div class="st win"><span>Express</span><pre class="viz-code">WHERE user_id = ${req.userId}</pre><div class="n good">tjekker ejeren</div></div>
@@ -183,17 +183,17 @@
                 <div class="st"><span>Postgres</span><div class="n good">Bobs tråde</div></div>
               </div>
               <div class="row bad">
-                <div class="tag" style="--c: var(--red)">Uden om Express<small>URL og anon key ligger i browseren</small></div>
+                <div class="tag" style="--c: var(--red)">Supabases REST-API<small>åbent som standard. Anon key ligger i browseren</small></div>
                 <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /rest/v1/threads</pre><div class="n">med anon key</div></div>
                 <div class="ar">→</div>
-                <div class="st leak"><span>Supabase</span><pre class="viz-code">SELECT * FROM threads</pre><div class="n bad">ingen tjek</div></div>
+                <div class="st leak"><span>Supabase REST-API</span><pre class="viz-code">SELECT * FROM threads</pre><div class="n bad">ingen tjek</div></div>
                 <div class="ar">→</div>
                 <div class="st leak"><span>Postgres</span><div class="n bad">alle tråde</div><small class="c-muted">RLS er slået fra</small></div>
               </div>
             </div>
             <pre class="viz-code rls-curl">curl <span class="s">"$VITE_SUPABASE_URL/rest/v1/threads?select=*"</span> -H <span class="s">"apikey: $VITE_SUPABASE_ANON_KEY"</span></pre>
           </div>
-          <p class="bottom-line">Step 17 lukker den øverste vej. Den nederste går helt uden om Express.</p>
+          <p class="bottom-line">I bruger ikke REST-API'et. Men Supabase har åbnet det for alle tabeller i <code>public</code>.</p>
         </section>
 
         <section id="rls-til" class="fill" data-accent="green">
@@ -210,16 +210,16 @@
                 <div class="st"><span>Postgres</span><div class="n good">Bobs tråde</div><small class="c-muted">backenden ejer tabellen, så RLS rammer den ikke</small></div>
               </div>
               <div class="row good">
-                <div class="tag" style="--c: var(--green)">Uden om Express<small>samme curl som før</small></div>
+                <div class="tag" style="--c: var(--green)">Supabases REST-API<small>samme curl som før</small></div>
                 <div class="st"><span>Bobs browser</span><pre class="viz-code">GET /rest/v1/threads</pre><div class="n">med anon key</div></div>
                 <div class="ar">→</div>
-                <div class="st"><span>Supabase</span><pre class="viz-code">SELECT * FROM threads</pre></div>
+                <div class="st"><span>Supabase REST-API</span><pre class="viz-code">SELECT * FROM threads</pre></div>
                 <div class="ar">→</div>
                 <div class="st win"><span>Postgres</span><pre class="viz-code">RLS: ingen policy</pre><div class="n good">[ ]</div></div>
               </div>
             </div>
           </div>
-          <p class="bottom-line">Nu står reglen to steder: i Express og i databasen.</p>
+          <p class="bottom-line">Express tjekker stadig ejeren. RLS lukker REST-API'et.</p>
         </section>
 
         <section id="rls-veje" class="fill" data-accent="green">
@@ -228,15 +228,15 @@
           <div class="stage">
             <div class="col3 c2 rls2">
               <article style="--c: var(--green)">
-                <span>Data · gennem Express</span>
-                <strong>RLS til på alle tabeller</strong>
-                <p>Så afviser Supabase anon key. Jeres backend forbinder direkte til Postgres og mærker ingen forskel.</p>
+                <span>Slå til · alle tabeller i public</span>
+                <strong>RLS til, ingen policies</strong>
+                <p>Så lukker REST-API'et for anon key. Jeres backend forbinder direkte til Postgres og mærker ingen forskel.</p>
                 <pre class="viz-code"><span class="k">alter table</span> threads
   <span class="k">enable row level security</span>;</pre>
                 <div class="foot">Express tjekker stadig <code>req.userId</code> og rollen.</div>
               </article>
               <article style="--c: var(--cyan)">
-                <span>Login · direkte fra frontenden</span>
+                <span>Uændret · login direkte fra frontenden</span>
                 <strong>supabase.auth virker som før</strong>
                 <p>Login og tokens ligger i Supabase Auth, ikke i jeres tabeller. RLS ændrer ikke ved det.</p>
                 <pre class="viz-code"><span class="k">await</span> supabase.auth.signInWithPassword({
@@ -247,7 +247,7 @@
               </article>
             </div>
           </div>
-          <p class="bottom-line"><b>Advisors → Security Advisor</b> i Supabase viser, hvilke tabeller der mangler RLS.</p>
+          <p class="bottom-line">Vil I lukke helt: slå <b>Data API</b> (REST-API'et) fra i Supabase. <b>Security Advisor</b> viser, hvilke tabeller der mangler RLS.</p>
         </section>
 
         <section id="policy" class="fill" data-accent="cyan">
