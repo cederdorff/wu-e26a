@@ -1,6 +1,9 @@
 # RACE + MAGL - Vejledning: Database modellering - 02-12-2026
 
-*Modulet har endnu ikke indhold i Canvas.*
+## Materialer
+
+- **Slides:**
+  - [Vejledning · Fem nedslag i jeres repositories](https://cederdorff.com/wu-e26a/vejledning-projekt/)
 
 ---
 

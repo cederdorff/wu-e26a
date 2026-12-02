@@ -20,7 +20,8 @@ export default defineConfig({
         reactIntro: resolve("slides/react-intro/index.html"),
         supabaseAuth: resolve("slides/supabase-auth/index.html"),
         bearerToken: resolve("slides/bearer-token/index.html"),
-        sessionExpiration: resolve("slides/session-expiration/index.html")
+        sessionExpiration: resolve("slides/session-expiration/index.html"),
+        vejledningProjekt: resolve("slides/vejledning-projekt/index.html")
       }
     }
   }
