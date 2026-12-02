@@ -1,6 +1,6 @@
 # Canvas-moduler · WU-E26A
 
-Senest hentet: 2026-12-02T07:32:41.527Z
+Senest hentet: 2026-12-02T07:41:59.089Z
 
 Kursus: [WU-E26A](https://eaaa.instructure.com/courses/32059)
 

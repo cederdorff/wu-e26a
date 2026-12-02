@@ -86,3 +86,49 @@
 .check5 .ex small {
   font-size: 17px;
 }
+
+/* Datamodel slide: steps and checklist inside two .col3 cards */
+.dm2 article {
+  grid-template-rows: auto auto 1fr auto;
+  gap: 14px;
+  padding: 28px 32px;
+}
+.dm-steps,
+.dm-check {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  margin: 0;
+  padding-left: 1.3em;
+}
+.dm-steps li,
+.dm-check li {
+  margin: 0;
+  color: var(--muted);
+  font-size: 23px !important;
+  line-height: 1.35 !important;
+}
+.dm-steps li::marker,
+.dm-check li::marker {
+  color: var(--c);
+  font-weight: 800;
+}
+.dm-steps b,
+.dm-check b {
+  color: var(--ink);
+}
+.dm2 {
+  grid-template-columns: 2fr 3fr;
+}
+.dm-check {
+  gap: 10px;
+}
+.dm-check li {
+  font-size: 21px !important;
+}
+.col3.c2.dm2 {
+  grid-template-columns: 2fr 3fr;
+}
+.dm-check code {
+  white-space: nowrap;
+}

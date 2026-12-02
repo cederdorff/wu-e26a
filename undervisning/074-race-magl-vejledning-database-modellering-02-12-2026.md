@@ -4,7 +4,18 @@
 
 ## Dagens fokus
 
-Vejledning i semesterprojektet. Vi starter med fem nedslag i jeres repositories: pull requests og reviews, issues og board, ejerskab, merge conflicts og walking skeleton. Bagefter arbejder I videre, og vi kommer rundt til grupperne.
+Vejledning i semesterprojektet. Vi starter med fem nedslag i jeres repositories: pull requests og reviews, issues og board, ejerskab, merge conflicts og walking skeleton.
+
+Dagens tema er database modellering, og I afleverer jeres **opdaterede ER-diagram** i dag. Hver gruppe viser deres datamodel for RACE ved bordet, cirka fem minutter. Åbn jeres projekt i Supabase under **Database → Schema Visualizer**, eller medbring en tegning. Jeres model er godkendt, når I kan vise:
+
+- primary keys og foreign keys, og jeres relationer: 1:N, og N:M via en join-tabel
+- at den samme data ikke står to steder (3NF)
+- hvem der ejer en række, og hvor rollen står (`user_id`, rolle og `ON DELETE`)
+- hvilke tabeller brugerne deler, så de ser eller påvirker hinandens data
+- jeres 3+ mønstre fra projektkontrakten, og hvor de ses i modellen
+- at hver af jer kan pege på sine egne tabeller: hvilken user story de løser, og hvorfor de ser sådan ud
+
+Det sidste punkt er også punkt 2 i jeres feature-log til eksamen. Det, vi finder, laver I til issues.
 
 ---
 
@@ -12,7 +23,7 @@ Vejledning i semesterprojektet. Vi starter med fem nedslag i jeres repositories:
 
 ### Præsentationer
 
-- [Vejledning · Fem nedslag i jeres repositories](https://cederdorff.com/wu-e26a/vejledning-projekt/)
+- [Vejledning · Datamodel og fem nedslag i jeres repositories](https://cederdorff.com/wu-e26a/vejledning-projekt/)
 
 ---
 
