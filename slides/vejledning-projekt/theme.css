@@ -194,3 +194,104 @@
 .reveal pre.viz-code.rls-curl {
   font-size: 17px;
 }
+
+/* RLS definition: authn vs authz, and three levels */
+.rls-def article {
+  grid-template-rows: auto auto 1fr;
+  gap: 14px;
+  padding: 26px 30px;
+}
+.rls-def .aa,
+.rls-def .lvl {
+  display: grid;
+  align-content: center;
+  gap: 14px;
+}
+.rls-def .aa > div,
+.rls-def .lvl > div {
+  display: grid;
+  gap: 4px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #090d0d;
+}
+.rls-def .aa b,
+.rls-def .lvl b {
+  color: var(--ink);
+  font-size: 24px;
+}
+.rls-def .aa small {
+  color: var(--c);
+  font-size: 20px;
+  font-weight: 750;
+}
+.rls-def .aa p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 19px !important;
+}
+.rls-def .lvl > div {
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  gap: 14px;
+}
+.rls-def .lvl code {
+  justify-self: start;
+  font-size: 16px;
+}
+.rls-def .lvl small {
+  font-size: 18px;
+  font-weight: 750;
+}
+.rls-def .lvl .bad small { color: var(--red); }
+.rls-def .lvl .ok small { color: var(--green); }
+.rls-def .lvl .bad b { color: var(--muted); }
+
+/* Annotated policy: code line left, explanation right */
+.anat-pol {
+  display: grid;
+  gap: 10px;
+}
+.anat-pol .ln {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+}
+.anat-pol .ln > code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 600 22px/1.4 "SFMono-Regular", Consolas, monospace;
+}
+.anat-pol .ln > code .k { color: var(--orange); }
+.anat-pol .ln > code .s { color: var(--yellow); }
+.anat-pol .ln > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 21px !important;
+  line-height: 1.35 !important;
+}
+.anat-pol .ln.hl {
+  border-color: color-mix(in srgb, var(--cyan) 55%, transparent);
+  background: color-mix(in srgb, var(--cyan) 9%, transparent);
+}
+.rls2 .viz-code {
+  font-size: 16px;
+}
+.rls-def .lvl code {
+  white-space: nowrap;
+}
+.rls-def .lvl > div {
+  grid-template-columns: 110px auto 1fr;
+}
+.rls-def .lvl small {
+  justify-self: end;
+  text-align: right;
+}

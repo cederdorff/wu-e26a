@@ -142,6 +142,33 @@
           <p class="bottom-line">Fra MAGL's arbejdsark. Vis jeres model på samme måde: tabeller, nøgler, relationer og roller.</p>
         </section>
 
+        <section id="rls-hvad" class="fill" data-accent="orange">
+          <span class="eyebrow">Row Level Security · hvad er det?</span>
+          <h2>RLS er authorization i databasen</h2>
+          <div class="stage">
+            <div class="col3 c2 rls-def">
+              <article style="--c: var(--purple)">
+                <span>To spørgsmål</span>
+                <strong>Hvem er du? Hvad må du?</strong>
+                <div class="aa">
+                  <div><b>Authentication</b><small>Hvem er du?</small><p>Login og token. RACE 9 og 10.</p></div>
+                  <div><b>Authorization</b><small>Hvad må du?</small><p>Bob får 404 på alices tråd. Step 17.</p></div>
+                </div>
+              </article>
+              <article style="--c: var(--orange)">
+                <span>Tre steder at tjekke "hvad må du?"</span>
+                <strong>Jo tættere på data, jo sikrere</strong>
+                <div class="lvl">
+                  <div class="bad"><b>UI</b><code>{isOwner &amp;&amp; &lt;Delete /&gt;}</code><small>✗ Skjuler kun knappen</small></div>
+                  <div class="ok"><b>Express</b><code>WHERE user_id = ${req.userId}</code><small>✓ Step 17</small></div>
+                  <div class="ok"><b>Postgres</b><code>RLS + policy</code><small>✓ Hver række, hver gang</small></div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <p class="bottom-line"><b>RLS:</b> databasen tjekker hver række. Må den, der spørger, se eller ændre den? Reglen hedder en <b>policy</b>.</p>
+        </section>
+
         <section id="rls" class="fill" data-accent="orange">
           <span class="eyebrow">Row Level Security · tilbage til chatbotten</span>
           <h2>To veje ind til de samme tråde</h2>
@@ -197,7 +224,7 @@
 
         <section id="rls-veje" class="fill" data-accent="green">
           <span class="eyebrow">Row Level Security · i jeres projekt</span>
-          <h2>Slå RLS til. I behøver ingen policies</h2>
+          <h2>Slå RLS til. I behøver ikke policies endnu</h2>
           <div class="stage">
             <div class="col3 c2 rls2">
               <article style="--c: var(--green)">
@@ -221,6 +248,86 @@
             </div>
           </div>
           <p class="bottom-line"><b>Advisors → Security Advisor</b> i Supabase viser, hvilke tabeller der mangler RLS.</p>
+        </section>
+
+        <section id="policy" class="fill" data-accent="cyan">
+          <span class="eyebrow">Policies · hvis I en dag lader frontenden hente direkte</span>
+          <h2>Sådan ser en policy ud</h2>
+          <div class="stage">
+            <div class="anat-pol">
+              <div class="ln"><code><span class="k">create policy</span> <span class="s">"Egne tråde"</span></code><p>Et navn, du selv vælger</p></div>
+              <div class="ln"><code><span class="k">on</span> threads</code><p>Tabellen, reglen gælder for</p></div>
+              <div class="ln"><code><span class="k">for select</span></code><p>Handlingen: <code>select</code>, <code>insert</code>, <code>update</code> eller <code>delete</code></p></div>
+              <div class="ln"><code><span class="k">to</span> authenticated</code><p>Kun brugere, der er logget ind</p></div>
+              <div class="ln hl"><code><span class="k">using</span> ((<span class="k">select</span> auth.uid()) = user_id);</code><p>Reglen for hver række. <code>auth.uid()</code> er brugerens id fra tokenet</p></div>
+            </div>
+          </div>
+          <p class="bottom-line">Skriv den i Supabase under <b>SQL Editor</b>. Test med <code>curl</code> og dit token i <code>Authorization: Bearer</code>, som i RACE 10.</p>
+        </section>
+
+        <section id="policy-egne" class="fill" data-accent="cyan">
+          <span class="eyebrow">Policies · chatbotten</span>
+          <h2>Se og oprette egne tråde</h2>
+          <div class="stage">
+            <div class="col3 c2 rls2">
+              <article style="--c: var(--cyan)">
+                <span>select · using</span>
+                <strong>Hvilke rækker må du se?</strong>
+                <pre class="viz-code"><span class="k">create policy</span> <span class="s">"Se egne tråde"</span>
+<span class="k">on</span> threads <span class="k">for select</span>
+<span class="k">to</span> authenticated
+<span class="k">using</span> ((<span class="k">select</span> auth.uid()) = user_id);</pre>
+                <div class="foot">Bob får kun sine egne. Alices rækker er der bare ikke.</div>
+              </article>
+              <article style="--c: var(--green)">
+                <span>insert · with check</span>
+                <strong>Hvilke rækker må du skrive?</strong>
+                <pre class="viz-code"><span class="k">create policy</span> <span class="s">"Opret egne tråde"</span>
+<span class="k">on</span> threads <span class="k">for insert</span>
+<span class="k">to</span> authenticated
+<span class="k">with check</span> ((<span class="k">select</span> auth.uid()) = user_id);</pre>
+                <div class="foot">Bob kan ikke oprette en tråd med alices <code>user_id</code>.</div>
+              </article>
+            </div>
+          </div>
+          <p class="bottom-line"><b>using</b> tjekker rækker, der findes. <b>with check</b> tjekker rækker, du prøver at skrive.</p>
+        </section>
+
+        <section id="policy-mere" class="fill" data-accent="purple">
+          <span class="eyebrow">Policies · chatbotten</span>
+          <h2>Beskeder og roller</h2>
+          <div class="stage">
+            <div class="col3 c2 rls2">
+              <article style="--c: var(--cyan)">
+                <span>messages · slå op i threads</span>
+                <strong>Beskeder i dine egne tråde</strong>
+                <pre class="viz-code"><span class="k">create policy</span> <span class="s">"Beskeder i egne tråde"</span>
+<span class="k">on</span> messages <span class="k">for select</span>
+<span class="k">to</span> authenticated
+<span class="k">using</span> (<span class="k">exists</span> (
+  <span class="k">select</span> 1 <span class="k">from</span> threads
+  <span class="k">where</span> threads.id = messages.thread_id
+    <span class="k">and</span> threads.user_id = (<span class="k">select</span> auth.uid())
+));</pre>
+                <div class="foot"><code>messages</code> har ingen <code>user_id</code>. Så spørger du tråden.</div>
+              </article>
+              <article style="--c: var(--purple)">
+                <span>delete · roller i thread_members</span>
+                <strong>Kun admin må slette tråden</strong>
+                <pre class="viz-code"><span class="k">create policy</span> <span class="s">"Admin sletter tråd"</span>
+<span class="k">on</span> threads <span class="k">for delete</span>
+<span class="k">to</span> authenticated
+<span class="k">using</span> (<span class="k">exists</span> (
+  <span class="k">select</span> 1 <span class="k">from</span> thread_members m
+  <span class="k">where</span> m.thread_id = threads.id
+    <span class="k">and</span> m.user_id = (<span class="k">select</span> auth.uid())
+    <span class="k">and</span> m.role = <span class="s">'admin'</span>
+));</pre>
+                <div class="foot">Brugeren skal også have lov at se sine egne rækker i <code>thread_members</code>.</div>
+              </article>
+            </div>
+          </div>
+          <p class="bottom-line">Samme tabeller som i ER-diagrammet. Roller i en tabel kan håndhæves af databasen.</p>
         </section>
       </div>
     </div>
