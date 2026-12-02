@@ -12,7 +12,6 @@ Dagens tema er database modellering, og I afleverer jeres **opdaterede ER-diagra
 - at den samme data ikke står to steder (3NF)
 - hvem der ejer en række, og hvor rollen står (`user_id`, rolle og `ON DELETE`)
 - hvilke tabeller brugerne deler, så de ser eller påvirker hinandens data
-- jeres 3+ mønstre fra projektkontrakten, og hvor de ses i modellen
 - at hver af jer kan pege på sine egne tabeller: hvilken user story de løser, og hvorfor de ser sådan ud
 
 Det sidste punkt er også punkt 2 i jeres feature-log til eksamen. Det, vi finder, laver I til issues.
