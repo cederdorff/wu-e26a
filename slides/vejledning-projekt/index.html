@@ -164,12 +164,13 @@
                 </div>
               </article>
               <article style="--c: var(--orange)">
-                <span>Tre steder at tjekke "hvad må du?"</span>
-                <strong>Jo tættere på data, jo sikrere</strong>
-                <div class="lvl">
-                  <div class="bad"><b>UI</b><code>{isOwner &amp;&amp; &lt;Delete /&gt;}</code><small>✗ Skjuler kun knappen</small></div>
-                  <div class="ok"><b>Express</b><code>WHERE user_id = ${req.userId}</code><small>✓ Step 17</small></div>
-                  <div class="ok"><b>Postgres</b><code>RLS + policy</code><small>✓ Hver række, via Supabase</small></div>
+                <span>Lag af authorization</span>
+                <strong>Hvert lag kan sige nej</strong>
+                <div class="layers">
+                  <div class="req">Bobs request<i>↓</i></div>
+                  <div class="ly ui"><b>UI</b><code>{isOwner &amp;&amp; &lt;Delete /&gt;}</code><small>✗ Kan omgås. Kun brugervenlighed</small></div>
+                  <div class="ly ex"><b>Express</b><code>WHERE user_id = ${req.userId}</code><small>✓ Jeres tjek. Step 17</small></div>
+                  <div class="ly db"><b>Postgres · RLS</b><code>RLS slået til</code><small>✓ Sidste lag. Lukker REST-API'et</small></div>
                 </div>
               </article>
             </div>

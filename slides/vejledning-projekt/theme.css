@@ -452,3 +452,75 @@
 }
 .chain b:last-child { color: var(--c); }
 .chain i { color: var(--muted); font-style: normal; }
+
+/* Layers of authorization: narrow UI on top, Postgres as foundation */
+.layers {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 10px;
+}
+.layers .req {
+  display: grid;
+  justify-items: center;
+  color: var(--muted);
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.layers .req i {
+  color: var(--ink);
+  font-size: 26px;
+  font-style: normal;
+  line-height: 1;
+}
+.layers .ly {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 4px 14px;
+  width: 100%;
+  padding: 12px 18px;
+  border-radius: 12px;
+}
+.layers .ly b {
+  font-size: 21px;
+}
+.layers .ly code {
+  justify-self: end;
+  white-space: nowrap;
+  font-size: 15px;
+}
+.layers .ly small {
+  grid-column: 1 / -1;
+  font-size: 17px;
+  font-weight: 750;
+}
+.layers .ui {
+  width: 72%;
+  border: 2px dashed color-mix(in srgb, var(--red) 60%, transparent);
+  background: transparent;
+}
+.layers .ui b { color: var(--muted); }
+.layers .ui small { color: var(--red); }
+.layers .ex {
+  width: 86%;
+  border: 2px solid color-mix(in srgb, var(--green) 55%, transparent);
+  background: color-mix(in srgb, var(--green) 10%, transparent);
+}
+.layers .ex small { color: var(--green); }
+.layers .db {
+  border: 2px solid color-mix(in srgb, var(--orange) 70%, transparent);
+  background: color-mix(in srgb, var(--orange) 16%, transparent);
+}
+.layers .db small { color: var(--orange); }
+
+/* Fix: table names in the RLS table list */
+.reveal .tlist code {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 18px;
+}
